@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PlanExc — Plan excellent.</title>
+<meta name="description" content="PlanExc makes project planning simple, visible and fast. Build schedules quicker, plan to the finest detail and see what drives your finish date.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjU0IDEyNTQiIHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiPgogIDxyZWN0IHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiIHJ4PSI5NCIgcnk9Ijk0IiBmaWxsPSIjMDAzOEUwIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI1NjYsMTUzIDg1MywzMTggODUzLDYzNiA2MzksNzU3IDYzOSw0MzcgMzQ5LDI3NCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxwb2x5Z29uIHBvaW50cz0iNjAzLDQ1OCA2MDMsMTA3OSAzOTcsOTU4IDM5Niw1NzgiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --fh:Manrope,system-ui,sans-serif; --fb:Manrope,system-ui,sans-serif;
+  --teal:#2EC4C4; --teal-2:#33CCCC; --ink:#0B1220; --navy:#070D1A; --navy-2:#0E1A2F;
+  --text:#1B2433; --muted:#5B6678; --line:#E3E8EF; --bg:#FFFFFF; --bg-2:#F5F8FB;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);color:var(--text);background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.logo{font-family:var(--fh);letter-spacing:-.025em;font-weight:800}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:48px;padding:0 24px;border-radius:10px;font-weight:600;font-size:15px;transition:.2s}
+.btn-primary{background:var(--teal);color:#04101A;box-shadow:0 0 0 1px rgba(46,196,196,.4),0 8px 30px rgba(46,196,196,.35)}
+.btn-primary:hover{background:#4fd8d8;transform:translateY(-1px)}
+.btn-ghost{border:1px solid rgba(255,255,255,.22);color:#E6EEF7}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+
+/* NAV */
+nav{position:absolute;top:0;left:0;right:0;z-index:10}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.logo{font-size:24px;font-weight:700;color:#fff;display:flex;align-items:center;gap:10px}
+.logo-mark{width:30px;height:30px;border-radius:8px;background:linear-gradient(135deg,var(--teal),#1a7f9c);position:relative;box-shadow:0 0 20px rgba(46,196,196,.5)}
+.logo-mark:after{content:"";position:absolute;left:7px;right:7px;top:9px;height:3px;background:#04101A;border-radius:2px;box-shadow:0 5px 0 #04101A,4px 10px 0 #04101A}
+.logo b span{color:var(--teal)}
+.tmk{font-size:.42em;font-weight:600;vertical-align:super;margin-left:2px;opacity:.75}
+.logo-img{width:34px;height:34px;border-radius:8px;display:block}
+.logo .lw{display:flex;flex-direction:column;line-height:1;color:inherit}
+
+.logo .lw .tag{font-family:var(--fb);font-size:10.5px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#7F8DA3;margin-top:4px}
+.menu{display:flex;gap:30px;font-size:14.5px;color:#B8C4D6}
+.menu a:hover{color:#fff}
+nav .btn{height:40px;padding:0 18px;font-size:14px}
+
+/* HERO */
+.hero{position:relative;background:radial-gradient(1200px 600px at 75% 20%,#11304a 0%,transparent 60%),radial-gradient(800px 500px at 10% 90%,#0c2a33 0%,transparent 60%),var(--navy);color:#fff;overflow:hidden;padding:150px 0 110px}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 75%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;color:var(--teal);border:1px solid rgba(46,196,196,.35);background:rgba(46,196,196,.08);padding:6px 14px;border-radius:99px;margin-bottom:24px}
+.eyebrow i{width:6px;height:6px;border-radius:50%;background:var(--teal);box-shadow:0 0 10px var(--teal)}
+.hero h1{font-size:clamp(38px,4.6vw,58px);line-height:1.04;font-weight:700}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#8ff0e6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:19px;color:#AFBDD0;margin:22px 0 34px;max-width:520px}
+.cta{display:flex;gap:14px;flex-wrap:wrap}
+.hero small{display:block;margin-top:18px;color:#7F8DA3;font-size:13.5px}
+
+/* Gantt visual */
+.gantt{background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:22px;backdrop-filter:blur(8px);box-shadow:0 30px 80px rgba(0,0,0,.5),inset 0 1px 0 rgba(255,255,255,.08)}
+.g-head{display:flex;justify-content:space-between;font-size:12px;color:#7F8DA3;margin-bottom:16px}
+.g-head b{color:#DCE6F2;font-weight:600}
+.g-row{display:grid;grid-template-columns:110px 1fr;align-items:center;gap:12px;height:34px;font-size:12.5px;color:#AFBDD0}
+.g-track{position:relative;height:100%;border-left:1px solid rgba(255,255,255,.06)}
+.g-bar{position:absolute;top:10px;height:14px;border-radius:4px;background:linear-gradient(90deg,#1d6f86,var(--teal));transform-origin:left;animation:grow 1.2s cubic-bezier(.2,.8,.2,1) both}
+.g-bar.crit{background:linear-gradient(90deg,#b0423f,#ff7a6b)}
+.g-bar.done:after{content:"";position:absolute;inset:0;width:var(--p);background:rgba(255,255,255,.35);border-radius:4px}
+.g-today{position:absolute;top:0;bottom:0;left:52%;width:2px;background:var(--teal);box-shadow:0 0 12px var(--teal)}
+.g-today:before{content:"As On";white-space:nowrap;position:absolute;top:-18px;left:-14px;font-size:10px;color:var(--teal)}
+.g-foot{display:flex;gap:16px;margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08);font-size:12px;color:#7F8DA3}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:middle}
+@keyframes grow{from{transform:scaleX(0);opacity:0}to{transform:scaleX(1);opacity:1}}
+
+/* Flow strip */
+.flow{background:var(--navy-2);border-top:1px solid rgba(255,255,255,.06);color:#C9D4E3}
+.flow .wrap{display:grid;grid-template-columns:repeat(6,1fr);gap:0;padding:28px 24px}
+.step{position:relative;text-align:center;font-size:13.5px;font-weight:500;padding:0 6px}
+.step b{display:block;font-family:var(--fh);font-size:12px;color:var(--teal);margin-bottom:4px}
+.step:not(:last-child):after{content:"";position:absolute;right:-6px;top:50%;width:12px;height:1px;background:rgba(46,196,196,.5)}
+
+/* Light sections */
+section{padding:100px 0}
+.sec-head{max-width:640px;margin-bottom:56px}
+.kicker{font-size:13px;font-weight:600;color:#178A8A;text-transform:uppercase;letter-spacing:.12em;margin-bottom:12px}
+h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;color:var(--ink)}
+.sec-head p{color:var(--muted);font-size:17px;margin-top:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px;transition:.25s}
+.card:hover{border-color:rgba(46,196,196,.6);box-shadow:0 14px 40px rgba(16,40,70,.08);transform:translateY(-3px)}
+.ico{width:44px;height:44px;border-radius:11px;background:linear-gradient(135deg,rgba(46,196,196,.16),rgba(46,196,196,.04));display:grid;place-items:center;margin-bottom:18px}
+.ico svg{width:22px;height:22px;stroke:#178A8A;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:19px;color:var(--ink);margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px}
+
+.control{background:var(--bg-2)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.checks{list-style:none;margin-top:26px}
+.checks li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
+.checks li:before{content:"";position:absolute;left:0;top:15px;width:20px;height:20px;border-radius:50%;background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' stroke='%2304101A' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/20px}
+.review{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 20px 60px rgba(16,40,70,.08)}
+.review h4{font-family:var(--fh);font-size:15px;margin-bottom:14px;display:flex;justify-content:space-between}
+.review h4 span{font-family:var(--fb);font-size:12px;color:#B7791F;background:#FFF6E5;padding:3px 10px;border-radius:99px}
+.r-row{display:grid;grid-template-columns:1.4fr 1fr 1fr;font-size:13.5px;padding:10px 0;border-top:1px solid var(--line)}
+.r-row.h{color:var(--muted);font-size:12px;border-top:0}
+.r-row s{color:#9AA5B5}
+.r-row b{color:#178A8A}
+.r-act{display:flex;gap:10px;margin-top:16px}
+.r-act div{flex:1;height:38px;border-radius:8px;display:grid;place-items:center;font-size:13.5px;font-weight:600}
+
+/* Chooser */
+.choose .grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.prod{border:1px solid var(--line);border-radius:18px;padding:34px}
+.prod.main{border:1px solid transparent;background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,var(--teal),#1a7f9c) border-box;box-shadow:0 20px 60px rgba(46,196,196,.15)}
+.prod .tag{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.prod h3{font-size:28px;margin:6px 0 4px;color:var(--ink)}
+.prod .for{color:var(--muted);margin-bottom:20px}
+.prod ul{list-style:none;margin-bottom:26px}
+.prod li{padding:7px 0 7px 22px;position:relative;font-size:15px}
+.prod li:before{content:"";position:absolute;left:0;top:15px;width:8px;height:8px;border-radius:2px;background:var(--teal)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:#1c2a44}
+.btn-line{border:1px solid var(--line);color:var(--ink)}
+.btn-line:hover{border-color:var(--teal)}
+
+/* Trial band */
+.band{background:radial-gradient(700px 300px at 80% 0%,#11304a,transparent 70%),var(--navy);color:#fff;border-radius:24px;padding:64px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.band h2{color:#fff}
+.band p{color:#AFBDD0;margin-top:10px}
+.facts{display:flex;gap:28px;margin-top:22px;font-size:14px;color:#C9D4E3;flex-wrap:wrap}
+.facts b{font-family:var(--fh);font-size:26px;color:var(--teal);display:block}
+
+footer{border-top:1px solid var(--line);padding:44px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .logo{color:var(--ink);font-size:20px}
+footer nav{position:static}
+.flinks{display:flex;gap:22px;flex-wrap:wrap}
+.flinks a:hover{color:var(--ink)}
+.ph{background:#FFF6E5;color:#8A5A00;padding:1px 6px;border-radius:4px;font-size:12px}
+
+.reveal{opacity:0;transform:translateY(18px);transition:.7s cubic-bezier(.2,.8,.2,1)}
+.reveal.in{opacity:1;transform:none}
+
+
+/* Standouts */
+.stand{background:var(--bg)}
+.sb{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center;padding:56px 0;border-top:1px solid var(--line)}
+.sb:first-of-type{border-top:0}
+.sb.rev .sb-vis{order:-1}
+.sb h3{font-size:clamp(24px,2.6vw,32px);line-height:1.15;color:var(--ink);margin:6px 0 14px}
+.sb p{color:var(--muted);font-size:16.5px}
+.sb .num{font-family:var(--fh);font-size:13px;color:#178A8A;font-weight:600;letter-spacing:.1em}
+.sb ul{list-style:none;margin-top:18px}
+.sb li{padding:6px 0 6px 22px;position:relative;font-size:15px}
+.sb li:before{content:"";position:absolute;left:0;top:14px;width:8px;height:8px;border-radius:2px;background:var(--teal)}
+.sb-vis{background:var(--navy);border-radius:18px;padding:26px;color:#C9D4E3;box-shadow:0 24px 60px rgba(7,13,26,.25);position:relative;overflow:hidden;min-height:280px}
+.sb-vis .cap{font-size:12px;color:#7F8DA3;display:flex;justify-content:space-between;margin-bottom:14px}
+.sb-vis .cap b{color:#DCE6F2;font-weight:600}
+/* space */
+.site{position:relative;height:210px;border:1px dashed rgba(255,255,255,.15);border-radius:10px;background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:24px 24px}
+.blk{position:absolute;border-radius:6px;font-size:11px;display:grid;place-items:center;color:#04101A;font-weight:600}
+.zone{background:rgba(46,196,196,.18);border:1px solid rgba(46,196,196,.5);color:#8ff0e6}
+/* detail */
+.shrink{display:flex;align-items:center;justify-content:space-around;height:150px}
+.shrink div{text-align:center}
+.shrink b{display:block;font-family:var(--fh);font-size:44px;line-height:1}
+.shrink .from b{color:#7F8DA3;text-decoration:line-through;text-decoration-thickness:2px}
+.shrink .to b{color:var(--teal)}
+.shrink span{font-size:12px;color:#7F8DA3}
+.shrink i{font-style:normal;font-size:28px;color:var(--teal)}
+.chain{display:flex;gap:6px;margin-top:16px;align-items:center;font-size:11.5px}
+.chain em{font-style:normal;padding:6px 9px;border-radius:6px;background:rgba(255,255,255,.07);white-space:nowrap}
+.chain em.hot{background:rgba(255,122,107,.2);color:#ffb0a6;border:1px solid rgba(255,122,107,.5)}
+.chain s{flex:1;height:1px;background:rgba(46,196,196,.5);text-decoration:none;min-width:8px}
+/* cash */
+.cash{display:flex;align-items:flex-end;gap:8px;height:170px;border-bottom:1px solid rgba(255,255,255,.12);position:relative}
+.cash .c{flex:1;display:flex;gap:3px;align-items:flex-end;height:100%}
+.cash .c i{flex:1;border-radius:3px 3px 0 0;transform-origin:bottom;animation:rise 1s cubic-bezier(.2,.8,.2,1) both}
+.cash .in{background:var(--teal)}
+.cash .out{background:#5B6B86}
+.cash svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+@keyframes rise{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+/* Problems */
+.probs{background:var(--bg-2)}
+.pgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:.25s;cursor:pointer;position:relative}
+.pc:hover{border-color:rgba(46,196,196,.6)}
+.pc.me{border-color:var(--teal);box-shadow:0 0 0 3px rgba(46,196,196,.15)}
+.pc q{font-family:var(--fh);font-size:18px;line-height:1.3;color:var(--ink);quotes:none;padding-right:30px}
+.pc .tick{position:absolute;top:18px;right:18px;width:22px;height:22px;border-radius:6px;border:1.5px solid #C5CED9;transition:.2s}
+.pc.me .tick{background:var(--teal) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.5 2.5L14 7.5' stroke='%2304101A' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E") center/20px;border-color:var(--teal)}
+.pc .today{font-size:14px;color:var(--muted)}
+.pc .today b{color:#9A4A3F;font-weight:600}
+.pc .how{font-size:14px;color:var(--text);border-top:1px dashed var(--line);padding-top:12px;display:none}
+.pc .how b{color:#178A8A}
+.pc.open .how{display:block}
+.pc button{all:unset;font-size:13.5px;font-weight:600;color:#178A8A;cursor:pointer;margin-top:auto}
+.pc button:hover{text-decoration:underline}
+.score{margin-top:30px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--navy);color:#fff;border-radius:16px;padding:22px 28px}
+.score b{font-family:var(--fh);font-size:22px}
+.score b span{color:var(--teal)}
+.score p{color:#AFBDD0;font-size:14.5px}
+/* First 10 minutes */
+.ten{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;counter-reset:t}
+.ten div{border-left:2px solid var(--teal);padding:6px 0 6px 22px}
+.ten div:before{counter-increment:t;content:"Step " counter(t);font-family:var(--fh);font-size:12px;color:#178A8A;letter-spacing:.1em;text-transform:uppercase}
+.ten h3{font-size:19px;color:var(--ink);margin:6px 0}
+.ten p{color:var(--muted);font-size:15px}
+.site{overflow:hidden}
+.sh{position:absolute;border-radius:6px;font-size:10.5px;font-weight:600;display:grid;place-items:center;text-align:center;line-height:1.1;transition:box-shadow .15s,border-color .15s,background .15s}
+.sh.fix{background:rgba(46,196,196,.14);border:1px solid rgba(46,196,196,.5);color:#8ff0e6}
+.sh.mov{color:#04101A;border:1px solid transparent}
+.sh.hit{border:2px solid #ff5a4a!important;box-shadow:0 0 0 4px rgba(255,90,74,.25),0 0 18px rgba(255,90,74,.6)}
+.sh.fix.hit{background:rgba(255,90,74,.18);color:#ffd2cc}
+.boom{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;pointer-events:none;animation:boom .5s ease-out both}
+@keyframes boom{0%{transform:scale(.2) rotate(-20deg);opacity:0}40%{transform:scale(1.25) rotate(8deg);opacity:1}100%{transform:scale(1) rotate(0);opacity:1}}
+
+@media (max-width:900px){.pgrid,.ten{grid-template-columns:1fr 1fr}}
+@media (max-width:600px){.pgrid,.ten{grid-template-columns:1fr}}
+
+@media (max-width:900px){.sb{grid-template-columns:1fr;gap:28px}.sb.rev .sb-vis{order:0}}
+@media (max-width:600px){.shrink b{font-size:34px}.chain em:nth-child(5){display:none}}
+
+@media (max-width:900px){
+  .menu{display:none}
+  .hero{padding:120px 0 70px}
+  .hero .wrap,.split,.choose .grid2{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .flow .wrap{grid-template-columns:repeat(3,1fr);row-gap:18px}
+  .step:nth-child(3):after{display:none}
+  .band{padding:40px 28px}
+}
+@media (max-width:600px){
+  .wrap{padding:0 16px}
+  .grid3{grid-template-columns:1fr}
+  .flow .wrap{grid-template-columns:1fr 1fr}
+  .step:after{display:none}
+  section{padding:70px 0}
+  nav .btn{display:none}
+  .g-row{grid-template-columns:80px 1fr}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#"><img class="logo-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjU0IDEyNTQiIHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiPgogIDxyZWN0IHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiIHJ4PSI5NCIgcnk9Ijk0IiBmaWxsPSIjMDAzOEUwIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI1NjYsMTUzIDg1MywzMTggODUzLDYzNiA2MzksNzU3IDYzOSw0MzcgMzQ5LDI3NCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxwb2x5Z29uIHBvaW50cz0iNjAzLDQ1OCA2MDMsMTA3OSAzOTcsOTU4IDM5Niw1NzgiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==" alt="PlanExc logo" width="34" height="34"><span class="lw"><b style="font-weight:inherit">Plan<span>Exc</span><sup class="tmk">™</sup></b><small class="tag">Plan excellent.</small></span></a>
+    <div class="menu">
+      <a href="#problems">Problems we solve</a>
+      <a href="#standout">Why PlanExc</a>
+      <a href="features.html">Features</a>
+      <a href="compare.html">PlanExc or PlanXcel</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="support.html">Support</a>
+    </div>
+    <a class="btn btn-primary" href="trial.html">Free trial</a>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="eyebrow"><i></i>Simple to plan. Excellent to deliver.</div>
+      <h1>Planning made clear.<br><em>Decisions made easy.</em></h1>
+      <p class="lead">Build your schedule faster, go down to the finest detail and see exactly how work is rolling out. PlanExc takes the heavy lifting off the planner, so you can think, analyse and protect the finish date.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="trial.html">Start 30-day free trial</a>
+        <a class="btn btn-ghost" href="#features">See how it works</a>
+      </div>
+      <small>Windows 10/11 · 2 PCs · No card needed</small>
+    </div>
+
+    <div class="gantt" aria-label="Sample schedule">
+      <div class="g-head"><b>Tower B · Main Schedule</b><span>Critical path on</span></div>
+      <div class="g-row"><span>Piling</span><div class="g-track"><i class="g-bar done" style="left:2%;width:26%;--p:100%;animation-delay:.1s"></i></div></div>
+      <div class="g-row"><span>Pile caps</span><div class="g-track"><i class="g-bar done" style="left:22%;width:20%;--p:100%;animation-delay:.2s"></i></div></div>
+      <div class="g-row"><span>Columns L1</span><div class="g-track"><i class="g-bar crit done" style="left:38%;width:22%;--p:60%;animation-delay:.3s"></i><i class="g-today"></i></div></div>
+      <div class="g-row"><span>Slab L1</span><div class="g-track"><i class="g-bar crit" style="left:58%;width:18%;animation-delay:.4s"></i></div></div>
+      <div class="g-row"><span>MEP sleeves</span><div class="g-track"><i class="g-bar" style="left:50%;width:16%;animation-delay:.5s"></i></div></div>
+      <div class="g-row"><span>Columns L2</span><div class="g-track"><i class="g-bar crit" style="left:74%;width:22%;animation-delay:.6s"></i></div></div>
+      <div class="g-foot"><span><i class="dot" style="background:var(--teal)"></i>On plan</span><span><i class="dot" style="background:#ff7a6b"></i>Critical</span><span><i class="dot" style="background:#F2B544"></i>2 updates waiting</span></div>
+    </div>
+  </div>
+</header>
+
+<div class="flow">
+  <div class="wrap">
+    <div class="step"><b>01</b>Master schedule</div>
+    <div class="step"><b>02</b>Detail planning</div>
+    <div class="step"><b>03</b>Site updates</div>
+    <div class="step"><b>04</b>Progress &amp; forecast</div>
+    <div class="step"><b>05</b>Resources &amp; cost</div>
+    <div class="step"><b>06</b>Reports</div>
+  </div>
+</div>
+
+<section class="probs" id="problems">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Sound familiar?</div>
+      <h2>Real problems planners face every week.</h2>
+      <p>Tick the ones you face. Then see how PlanExc deals with each.</p>
+    </div>
+    <div class="pgrid">
+      <div class="pc reveal"><i class="tick"></i><q>Your schedule has thousands of activities, and you still can't say why the slab is late.</q><div class="today"><b>Usual way:</b> Add more activities and dig through links.</div><div class="how">Right-click any date and ask <b>Why this date</b>. PlanExc shows what drives it, step by step.</div><button type="button">How PlanExc does it &rarr;</button></div>
+      <div class="pc reveal"><i class="tick"></i><q>Site updates come in by WhatsApp, email and phone calls.</q><div class="today"><b>Usual way:</b> Copy, paste, chase, and hope nothing is missed.</div><div class="how">Teams update from a phone or QR label. <b>You review</b> old vs new before anything counts.</div><button type="button">How PlanExc does it &rarr;</button></div>
+      <div class="pc reveal"><i class="tick"></i><q>The finish date slipped, and nobody saw it coming.</q><div class="today"><b>Usual way:</b> Find out at the monthly review.</div><div class="how">Traffic lights show <b>which detail is pushing which activity</b>, while there is still time to act.</div><button type="button">How PlanExc does it &rarr;</button></div>
+      <div class="pc reveal"><i class="tick"></i><q>Two crews, one area, same week.</q><div class="today"><b>Usual way:</b> Find the clash on site.</div><div class="how"><b>Space planning</b> treats the area as a resource and flags the clash in the plan.</div><button type="button">How PlanExc does it &rarr;</button></div>
+      <div class="pc reveal"><i class="tick"></i><q>Progress looks fine, but cash is running short.</q><div class="today"><b>Usual way:</b> Finance and planning work from different sheets.</div><div class="how">Cost, invoicing and payments sit on <b>the same plan</b>, so the cash gap shows early.</div><button type="button">How PlanExc does it &rarr;</button></div>
+      <div class="pc reveal"><i class="tick"></i><q>The client wants a clear report by tomorrow.</q><div class="today"><b>Usual way:</b> Late night with screenshots and charts.</div><div class="how">Export a ready <b>dashboard</b> straight from your plan.</div><button type="button">How PlanExc does it &rarr;</button></div>
+    </div>
+    <div class="score reveal">
+      <div><b>You face <span id="cnt">0</span> of 6.</b><p id="msg">Tick a card to count it.</p></div>
+      <a class="btn btn-primary" href="trial.html">Try it on your own project</a>
+    </div>
+  </div>
+</section>
+
+<section class="stand" id="standout">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">What sets PlanExc apart</div>
+      <h2>Depth without the complexity.</h2>
+      <p>No tangled links. No rigid templates. Full freedom for the planner.</p>
+    </div>
+
+    <div class="sb reveal">
+      <div>
+        <div class="num">01 · SPACE PLANNING</div>
+        <h3>Plan with space as a resource.</h3>
+        <p>Assemblies share one shop. Each must be fitted out before it leaves, and the next one waits for the space. Define the blocks, link them to activities and watch the timeline play out.</p>
+        <ul><li>Space treated like any other resource</li><li>See one late item hold up the next job in the same bay</li><li>Spot the clash weeks before it happens</li></ul>
+      </div>
+      <div class="sb-vis">
+        <div class="cap"><b>Assembly Shop · plot plan</b><span id="wk">Week 1</span></div>
+        <svg id="shop" viewBox="0 0 400 320" style="width:100%;display:block" aria-label="Assembly shop animation"></svg>
+        <svg id="tl" viewBox="0 0 400 92" style="width:100%;display:block;margin-top:8px"></svg>
+        <div id="shopmsg" style="margin-top:10px;font-size:13px;min-height:38px;color:#DCE6F2"></div>
+      </div>
+    </div>
+
+    <div class="sb rev reveal">
+      <div>
+        <div class="num">02 · DETAIL PLANNING</div>
+        <h3>A lean schedule. Every detail kept.</h3>
+        <p>No more 20,000-activity schedules just to see what drives the finish. Keep the master schedule high level and put the detail in items and stages, with all the logic linked.</p>
+        <ul><li>Far fewer activities in the master schedule</li><li>Find exactly what is holding up completion</li><li>Know the next action before anything slips</li></ul>
+      </div>
+      <div class="sb-vis">
+        <div class="cap"><b>Master schedule size</b><span>Example</span></div>
+        <div class="shrink">
+          <div class="from"><b>20,000</b><span>activities before</span></div>
+          <i>→</i>
+          <div class="to"><b>1,500</b><span>activities + detail plan</span></div>
+        </div>
+        <div class="cap" style="margin:6px 0 0"><b>What is holding up Slab L3?</b></div>
+        <div class="chain"><em>Rebar delivery</em><s></s><em class="hot">Column C-14</em><s></s><em>Slab L3</em><s></s><em>Handover</em></div>
+      </div>
+    </div>
+
+    <div class="sb reveal">
+      <div>
+        <div class="num">03 · COST &amp; CASH FLOW</div>
+        <h3>Never run short of cash.</h3>
+        <p>Costs, commitments, contract value, invoicing and expected payments, all tied to the same plan. See cash in against cash out, month by month.</p>
+        <ul><li>Revenue linked to contract value and progress</li><li>Commitments planned against cash available</li><li>Early warning before a cash gap opens</li></ul>
+      </div>
+      <div class="sb-vis">
+        <div class="cap"><b>Cash flow forecast</b><span><i class="dot" style="background:var(--teal)"></i>In <i class="dot" style="background:#5B6B86;margin-left:10px"></i>Out</span></div>
+        <div class="cash">
+          <div class="c"><i class="in" style="height:20%"></i><i class="out" style="height:35%"></i></div>
+          <div class="c"><i class="in" style="height:38%;animation-delay:.1s"></i><i class="out" style="height:48%;animation-delay:.1s"></i></div>
+          <div class="c"><i class="in" style="height:55%;animation-delay:.2s"></i><i class="out" style="height:62%;animation-delay:.2s"></i></div>
+          <div class="c"><i class="in" style="height:72%;animation-delay:.3s"></i><i class="out" style="height:58%;animation-delay:.3s"></i></div>
+          <div class="c"><i class="in" style="height:84%;animation-delay:.4s"></i><i class="out" style="height:50%;animation-delay:.4s"></i></div>
+          <div class="c"><i class="in" style="height:66%;animation-delay:.5s"></i><i class="out" style="height:38%;animation-delay:.5s"></i></div>
+          <svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="8,92 25,82 42,72 58,58 75,40 92,30" fill="none" stroke="#8ff0e6" stroke-width="1.5" vector-effect="non-scaling-stroke" stroke-dasharray="4 3"/></svg>
+        </div>
+        <div class="cap" style="margin:12px 0 0"><span>Month 2: cash gap flagged</span><span style="color:#8ff0e6">Net position</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">One connected flow</div>
+      <h2>Everything from the master schedule to the site.</h2>
+      <p>Simple to build. Clear to read. Deep when you need it.</p>
+    </div>
+    <div class="grid3">
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 6h10M6 12h12M9 18h8"/></svg></div><h3>Schedule with CPM</h3><p>WBS, activities, calendars, links, critical path and Gantt. Import from and export to P6.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7"/></svg></div><h3>Plan the detail</h3><p>Break activities into items and stages with reusable models and work packages.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></div><h3>Updates from site</h3><p>Site teams update from their phone or a QR label. You review before anything changes.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 20c4-1 6-5 9-9s5-6 9-7"/><path d="M3 20h18"/></svg></div><h3>Progress &amp; forecast</h3><p>Plan, actual and forecast side by side, with S-curves and progress history.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9 9.5h4.5a2 2 0 010 4H10a2 2 0 000 4h5"/></svg></div><h3>Resources &amp; cost</h3><p>Quantities, resources, cost and revenue, tied to the same plan.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg></div><h3>See the impact</h3><p>Know what is late, what it pushes downstream and where to act first.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.5"/><circle cx="12" cy="6" r="2.5"/><circle cx="19" cy="12" r="2.5"/><circle cx="12" cy="18" r="2.5"/><path d="M7 10.8l3-3M14 7.5l3 3M17 13.2l-3 3"/></svg></div><h3>Collections &amp; phases</h3><p>Group items into collections and give each a phase. Phases link into an action line, so the logic builds itself.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 12h9M12 4v16M16 8h2M16 16h2"/></svg></div><h3>Space planning</h3><p>Treat space as a resource. Define blocks, animate the plan and catch clashes before they reach site.</p></div>
+      <div class="card reveal"><div class="ico"><svg viewBox="0 0 24 24"><rect x="8" y="2" width="8" height="20" rx="3"/><circle cx="12" cy="7" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="12" cy="17" r="1.6"/></svg></div><h3>Traffic lights &amp; enablers</h3><p>Continuous monitoring in red, amber and green. Enablers keep the plan strong and push for adherence.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="control" id="control">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="kicker">The planner stays in control</div>
+      <h2>Site updates never change your schedule silently.</h2>
+      <p style="color:var(--muted);font-size:17px;margin-top:14px">Every update is collected, summarised and shown to you first. You approve, then it counts.</p>
+      <ul class="checks">
+        <li>Review old and new values before you accept</li>
+        <li>Each change recorded with who and when</li>
+        <li>Committed plans stay fixed once work starts</li>
+      </ul>
+    </div>
+    <div class="review reveal">
+      <h4>Review site updates <span>3 waiting</span></h4>
+      <div class="r-row h"><span>Item · Stage</span><span>Old</span><span>New</span></div>
+      <div class="r-row"><span>Column C-14 · Rebar</span><span><s>40%</s></span><b>100%</b></div>
+      <div class="r-row"><span>Column C-15 · Shutter</span><span><s>—</s></span><b>Started 02 Dec</b></div>
+      <div class="r-row"><span>Slab S-2 · Pour</span><span><s>0%</s></span><b>35%</b></div>
+      <div class="r-act"><div style="background:var(--teal);color:#04101A">Accept</div><div style="border:1px solid var(--line)">Review each</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="choose" id="choose">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Two products, one family</div>
+      <h2>Two ways to plan excellently.</h2>
+      <p>Both are built by the same team, with the same planning logic.</p>
+    </div>
+    <div class="grid2">
+      <div class="prod reveal">
+        <div class="tag">Excel add-in</div>
+        <h3>PlanXcel<sup class="tmk">™</sup></h3>
+        <p class="for">For planners who work inside Excel.</p>
+        <ul><li>Works inside your Excel</li><li>Quick bar charts and distributions</li><li>Familiar sheets, more power</li></ul>
+        <a class="btn btn-line" href="https://planxcel.com">Go to PlanXcel</a>
+      </div>
+      <div class="prod main reveal">
+        <div class="tag" style="color:#178A8A">Standalone</div>
+        <h3>PlanExc</h3>
+        <p class="for">For planners who want the full picture in one app.</p>
+        <ul><li>Full planning and execution in one app</li><li>Site updates, forecast, cost and reports</li><li>Ready to grow to multi-user Enterprise</li></ul>
+        <a class="btn btn-dark" href="trial.html">Start free trial</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="first10" style="padding-bottom:40px">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div class="kicker">Your first 10 minutes</div>
+      <h2>See the value on day one.</h2>
+      <p>No training course needed to get the first answer.</p>
+    </div>
+    <div class="ten reveal">
+      <div><h3>Open your schedule</h3><p>Bring in a P6 or Excel schedule you already have.</p></div>
+      <div><h3>Ask "why this date?"</h3><p>Pick any late activity and see what is really driving it.</p></div>
+      <div><h3>Act on it</h3><p>See which items to push first to protect the finish date.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="trial" style="padding-top:20px">
+  <div class="wrap">
+    <div class="band reveal">
+      <div>
+        <h2>Try PlanExc free for 30 days.</h2>
+        <p>Full product during beta. Your licence key arrives by email.</p>
+        <div class="facts"><span><b>30</b>days</span><span><b>2</b>PCs</span><span><b>0</b>card needed</span></div>
+      </div>
+      <div class="cta">
+        <a class="btn btn-primary" href="trial.html">Start free trial</a>
+        <a class="btn btn-ghost" href="pricing.html">Pricing · Beta</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#"><img class="logo-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjU0IDEyNTQiIHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiPgogIDxyZWN0IHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiIHJ4PSI5NCIgcnk9Ijk0IiBmaWxsPSIjMDAzOEUwIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI1NjYsMTUzIDg1MywzMTggODUzLDYzNiA2MzksNzU3IDYzOSw0MzcgMzQ5LDI3NCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxwb2x5Z29uIHBvaW50cz0iNjAzLDQ1OCA2MDMsMTA3OSAzOTcsOTU4IDM5Niw1NzgiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==" alt="PlanExc logo" width="34" height="34"><span class="lw"><b style="font-weight:inherit">Plan<span>Exc</span><sup class="tmk">™</sup></b><small class="tag">Plan excellent.</small></span></a>
+      <p style="margin-top:8px">© 2026 Unicorn Info Solutions, Kochi, India</p>
+      <p class="tm" style="margin-top:10px;font-size:12px;max-width:680px;color:#8A94A6;line-height:1.5">PlanExc™ and PlanXcel™ are trademarks of Unicorn Info Solutions. Oracle and Primavera are registered trademarks of Oracle and/or its affiliates. Microsoft, Excel, Windows, .NET and SharePoint are trademarks of the Microsoft group of companies. Google is a trademark of Google LLC. Other names are trademarks of their respective owners. PlanExc is not affiliated with or endorsed by these companies.</p>
+    </div>
+    <div class="flinks">
+      <a href="features.html">Features</a><a href="compare.html">PlanXcel</a><a href="pricing.html">Pricing</a><a href="trial.html">Free trial</a><a href="support.html">Support</a><a href="about.html">About</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a><a href="eula.html">EULA</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+document.querySelectorAll('.pc').forEach(function(c){
+  var b=c.querySelector('button');
+  b.addEventListener('click',function(e){e.stopPropagation();c.classList.toggle('open');b.innerHTML=c.classList.contains('open')?'Hide':'How PlanExc does it &rarr;';});
+  c.addEventListener('click',function(){c.classList.toggle('me');var n=document.querySelectorAll('.pc.me').length;document.getElementById('cnt').textContent=n;
+    document.getElementById('msg').textContent=n==0?'Tick a card to count it.':(n<3?'PlanExc can help with each one.':'PlanExc was built for exactly this. Try it free for 30 days.');});
+});
+
+(function(){
+  var svg=document.getElementById('shop'); if(!svg) return;
+  var tl=document.getElementById('tl'), msg=document.getElementById('shopmsg'), wk=document.getElementById('wk');
+  var NS='http://www.w3.org/2000/svg', T=13;
+  function el(n,a,parent){var e=document.createElementNS(NS,n);for(var k in a)e.setAttribute(k,a[k]);(parent||svg).appendChild(e);return e;}
+  // shop shell
+  el('rect',{x:6,y:22,width:388,height:200,rx:8,fill:'rgba(255,255,255,.03)',stroke:'rgba(255,255,255,.25)','stroke-dasharray':'5 4'});
+  el('text',{x:12,y:16,fill:'#7F8DA3','font-size':10}).textContent='ASSEMBLY SHOP';
+  el('text',{x:12,y:314,fill:'#5B6678','font-size':9}).textContent='WAITING OUTSIDE';
+  var BX=[14,144,274], BW=112;
+  BX.forEach(function(x,i){
+    el('rect',{x:x,y:30,width:BW,height:184,rx:6,fill:'rgba(46,196,196,.06)',stroke:'rgba(46,196,196,.35)'});
+    el('text',{x:x+6,y:44,fill:'#8ff0e6','font-size':10,'font-weight':600}).textContent='Bay '+(i+1);
+    el('rect',{x:x+26,y:218,width:60,height:6,fill:'#0E1A2F'}); // door gap
+    el('text',{x:x+56,y:236,fill:'#5B6678','font-size':9,'text-anchor':'middle'}).textContent='door';
+  });
+  // assemblies: bay, plan in/out, actual in/out, equipment [name, plan, actual]
+  var A=[
+    {n:'A1',b:0,pi:0,po:5,ai:0,ao:8,c:'#7FB4FF',eq:[['E-102',1.2,1.2],['E-101 pump',2.5,6.5],['E-103',3.2,3.2]]},
+    {n:'A4',b:0,pi:5.6,po:10.6,ai:8.6,ao:13.6,c:'#C79BFF',eq:[['E-401',9.6,9.6],['E-402',10.6,10.6],['E-403',11.6,11.6]]},
+    {n:'A2',b:1,pi:0.4,po:6,ai:0.4,ao:6,c:'#F2B544',eq:[['E-201',1.6,1.6],['E-202',3,3],['E-203',4.4,4.4]]},
+    {n:'A5',b:1,pi:6.6,po:12,ai:6.6,ao:12,c:'#6EE7B7',eq:[['E-501',7.8,7.8],['E-502',9,9],['E-503',10.4,10.4]]},
+    {n:'A3',b:2,pi:0.8,po:7.4,ai:0.8,ao:7.4,c:'#FCA5A5',eq:[['E-301',2,2],['E-302',3.6,3.6],['E-303',5.2,5.2]]},
+    {n:'A6',b:2,pi:8,po:13,ai:8,ao:13,c:'#93C5FD',eq:[['E-601',9.2,9.2],['E-602',10.4,10.4],['E-603',11.6,11.6]]}
+  ];
+  var AW=86,AH=128,INY=60,OUTY=340,MV=0.6;
+  A.forEach(function(a){
+    a.g=el('g',{});
+    a.r=el('rect',{width:AW,height:AH,rx:6,fill:a.c,'fill-opacity':.22,stroke:a.c,'stroke-width':1.5},a.g);
+    a.t=el('text',{x:8,y:16,fill:'#fff','font-size':11,'font-weight':700},a.g);a.t.textContent='Assembly '+a.n;
+    a.eqEls=a.eq.map(function(e,i){
+      var y=28+i*32,g=el('g',{transform:'translate(8,'+y+')'},a.g);
+      var slot=el('rect',{width:AW-16,height:24,rx:4,fill:'none',stroke:'rgba(255,255,255,.18)','stroke-dasharray':'3 3'},g);
+      var box=el('rect',{width:AW-16,height:24,rx:4,fill:a.c,opacity:0},g);
+      var tx=el('text',{x:6,y:16,'font-size':9.5,fill:'#9AA5B5'},g);tx.textContent=e[0];
+      return {slot:slot,box:box,tx:tx,e:e};
+    });
+  });
+  var boom=el('g',{opacity:0});
+  el('path',{d:'M0 -16l4 9 9-4-4 9 9 4-9 4 4 9-9-4-4 9-4-9-9 4 4-9-9-4 9-4-4-9 9 4z',fill:'#ff5a4a',stroke:'#ffd2cc','stroke-width':1.2},boom);
+  el('text',{y:4,'text-anchor':'middle','font-size':12,'font-weight':800,fill:'#fff'},boom).textContent='!';
+
+  // timeline
+  function tel(n,a){return el(n,a,tl);}
+  var X0=44,XW=350; function tx(w){return X0+XW*w/T;}
+  for(var w=0;w<=T;w+=1){tel('line',{x1:tx(w),x2:tx(w),y1:10,y2:84,stroke:'rgba(255,255,255,.06)'});
+    if(w<T&&w%2==0)tel('text',{x:tx(w)+2,y:8,'font-size':8,fill:'#5B6678'}).textContent='W'+(w+1);}
+  ['Bay 1','Bay 2','Bay 3'].forEach(function(b,i){tel('text',{x:0,y:26+i*26,'font-size':9.5,fill:'#AFBDD0'}).textContent=b;});
+  A.forEach(function(a){var y=15+a.b*26;
+    tel('rect',{x:tx(a.pi),y:y,width:tx(a.po)-tx(a.pi),height:8,rx:2,fill:'none',stroke:a.c,'stroke-opacity':.7,'stroke-dasharray':'3 2'});
+    a.bar=tel('rect',{x:tx(a.ai),y:y+10,width:0,height:8,rx:2,fill:a.c});
+    a.late=tel('rect',{x:tx(Math.max(a.po,a.ai)),y:y+10,width:0,height:8,rx:2,fill:'#ff5a4a'});
+    tel('text',{x:tx(a.pi)+3,y:y+7,'font-size':7.5,fill:a.c}).textContent=a.n+' plan';
+  });
+  var ph=tel('line',{y1:10,y2:88,stroke:'#2EC4C4','stroke-width':1.5});
+  tel('text',{x:X0,y:91,'font-size':7.5,fill:'#5B6678'}).textContent='dashed = plan · solid = actual · red = delay';
+
+  function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
+  function draw(t){
+    wk.textContent='Week '+Math.min(T,Math.floor(t)+1);
+    var hit=null;
+    A.forEach(function(a){
+      var x=BX[a.b]+(BW-AW)/2,y,op=1;
+      // occupant ahead in same bay that is still inside
+      var blocker=A.filter(function(o){return o!==a&&o.b===a.b&&o.ai<a.ai&&t<o.ao+MV;})[0];
+      if(t<a.pi-MV){op=0;y=OUTY;}
+      else if(t<a.ai){ // trying to enter on plan, held at the occupant
+        var want=OUTY-(OUTY-INY)*clamp((t-(a.pi-MV))/MV,0,1);
+        var stop=blocker?Math.max(INY,0):INY;
+        if(blocker){var by=blocker.cy+AH;want=Math.max(want,by);if(want<=by+0.01){hit={a:a,o:blocker,x:x+AW/2,y:by};}}
+        y=want;
+      }
+      else if(t<a.ai+MV){y=OUTY-(OUTY-INY)*clamp((t-a.ai)/MV,0,1);if(a.ai>a.pi)y=Math.max(y,INY);}
+      else if(t<a.ao){y=INY;}
+      else {y=INY-(INY+AH+20)*clamp((t-a.ao)/MV,0,1);op=1-clamp((t-a.ao)/MV,0,1);}
+      // A4 waiting: keep it below the occupant even while occupant leaves
+      a.cy=y;
+      a.g.setAttribute('transform','translate('+x+','+y+')');a.g.setAttribute('opacity',op);
+      a.r.setAttribute('stroke',a.c);a.r.setAttribute('stroke-width',1.5);
+      a.eqEls.forEach(function(q){
+        var done=t>=q.e[2], late=q.e[2]>q.e[1]&&t>=q.e[1]&&!done;
+        q.box.setAttribute('opacity',done?.85:0);
+        q.tx.setAttribute('fill',done?'#04101A':(late?'#ff9a8d':'#9AA5B5'));
+        q.slot.setAttribute('stroke',late?'#ff5a4a':'rgba(255,255,255,.18)');
+        q.tx.textContent=late?q.e[0].split(' ')[0]+' · LATE':q.e[0];
+      });
+      // timeline bars
+      var end=Math.min(t,a.ao);
+      a.bar.setAttribute('width',Math.max(0,tx(Math.min(end,Math.max(a.po,a.ai)))-tx(a.ai)));
+      var ls=Math.max(a.po,a.ai);
+      a.late.setAttribute('x',tx(ls));
+      a.late.setAttribute('width',a.ao>a.po&&end>ls?tx(end)-tx(ls):0);
+    });
+    // waiting assembly drawn as delay (plan in -> actual in) in red on timeline
+    if(hit){boom.setAttribute('opacity',1);boom.setAttribute('transform','translate('+hit.x+','+hit.y+')');
+      [hit.a,hit.o].forEach(function(o){o.r.setAttribute('stroke','#ff5a4a');o.r.setAttribute('stroke-width',3);});}
+    else boom.setAttribute('opacity',0);
+    ph.setAttribute('x1',tx(t));ph.setAttribute('x2',tx(t));
+    var m;
+    if(t<2.5)m='All three bays are fitting out assemblies on plan.';
+    else if(t<5)m='<b style="color:#ff9a8d">E-101 pump is late.</b> PlanExc flags it now: A1 cannot leave Bay 1 on time, and A4 is next in that bay.';
+    else if(t<8.6)m='<b style="color:#ff9a8d">Clash in Bay 1.</b> A4 is due in, but A1 is still there waiting for its pump.';
+    else m='Pump installed, A1 released. <b style="color:#8ff0e6">A4 starts 3 weeks late</b>, and you saw it coming in week 3.';
+    if(msg.innerHTML!==m)msg.innerHTML=m;
+  }
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches, SPW=1.3, LOOP=T+2;
+  if(reduce){draw(6.5);return;}
+  var t0=null;
+  function frame(ms){if(t0===null)t0=ms;var t=((ms-t0)/1000/SPW)%LOOP;draw(Math.min(t,T));requestAnimationFrame(frame);}
+  requestAnimationFrame(frame);
+})();
+
+</script>
+</body>
+</html>
