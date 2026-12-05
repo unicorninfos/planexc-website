@@ -1,0 +1,9 @@
+{
+  "version": "1.0.4.88",
+  "build": "CF",
+  "channel": "beta",
+  "download_url": "https://planexc.com/trial.html",
+  "sha256": "beda43942d9ef1c18964039f3a8ab76f3c915774b3129b78a33cc78678354b23",
+  "notes": "Quick Plan fixes and signed setup.",
+  "published": "2026-12-05"
+}
