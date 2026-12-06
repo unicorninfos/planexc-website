@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4.89",
-  "build": "CG",
+  "version": "1.0.4.90",
+  "build": "CJ",
   "channel": "beta",
   "download_url": "https://planexc.com/trial.html",
-  "sha256": "acfa68d096d55f17c0114a073fcaed81078564db832a70f7088d81fa6f9f5ac9",
-  "notes": "Check for updates, Report a problem, Help topics and keyboard shortcuts, column resize.",
+  "sha256": "d359b47cced98c7c5dcf6e71633489f53bfc04d1812684c30f74db6bbd34ec47",
+  "notes": "Safer Delete, Ctrl+S and Ctrl+Z, offline activation, Space Planning import checks, consistent wording.",
   "published": "2026-12-06"
 }
