@@ -347,7 +347,7 @@ table.cmp{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}
   <label class="full">Anything you'd like PlanExc to do for you? (optional)<textarea name="notes" rows="2" maxlength="500"></textarea></label>
   <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off"></label>
   <label class="ck full"><input type="checkbox" name="consent" value="yes"><span>I agree that Unicorn Info Solutions may email me about PlanExc early bird offers and launch news. See our <a href="privacy.html" style="color:#8ff0e6">Privacy policy</a>.</span></label>
-  <button class="btn btn-primary" type="submit">Join early bird</button>
+  <div class="cf-turnstile full" data-sitekey="0x4AAAAAAGieLZRJ4Jev6qlD" data-theme="dark"></div><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script><button class="btn btn-primary" type="submit">Join early bird</button>
   <p class="ebmsg" id="ebmsg" role="status"></p>
  </form>
 </div></div></section>
@@ -368,7 +368,7 @@ table.cmp{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}
     else{say((x.j&&x.j.error)||'Something went wrong. Please email support@planexc.com.','err');}
    })
    .catch(function(){say('Could not send right now. Please email support@planexc.com.','err');})
-   .finally(function(){b.disabled=false;});
+   .finally(function(){b.disabled=false;if(window.turnstile){try{turnstile.reset();}catch(e){}}});
  });
 })();
 </script>
