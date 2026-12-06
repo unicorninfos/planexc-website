@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4.88",
-  "build": "CF",
+  "version": "1.0.4.89",
+  "build": "CG",
   "channel": "beta",
   "download_url": "https://planexc.com/trial.html",
-  "sha256": "beda43942d9ef1c18964039f3a8ab76f3c915774b3129b78a33cc78678354b23",
-  "notes": "Quick Plan fixes and signed setup.",
-  "published": "2026-12-05"
+  "sha256": "acfa68d096d55f17c0114a073fcaed81078564db832a70f7088d81fa6f9f5ac9",
+  "notes": "Check for updates, Report a problem, Help topics and keyboard shortcuts, column resize.",
+  "published": "2026-12-06"
 }
