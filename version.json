@@ -3,7 +3,7 @@
   "build": "CJ",
   "channel": "beta",
   "download_url": "https://planexc.com/trial.html",
-  "sha256": "1200e64b397e45c5be42eeec872ba57145e2d93dcb506288b3311765652c8284",
+  "sha256": "d359b47cced98c7c5dcf6e71633489f53bfc04d1812684c30f74db6bbd34ec47",
   "notes": "Safer Delete, Ctrl+S and Ctrl+Z, offline activation, Space Planning import checks, consistent wording.",
   "published": "2026-12-06"
 }
