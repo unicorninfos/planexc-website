@@ -1,9 +1,9 @@
 {
   "version": "1.0.4.91",
-  "build": "CN",
-  "channel": "beta",
-  "download_url": "https://planexc.com/trial.html",
+  "build": "04CN",
+  "channel": "Trial (Beta)",
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/tag/build04cn-1.0.4.91",
   "sha256": "aa5b725792207ad469b9fa2dbfe0463daa68beb9abdbc3a297a9360a70d8e504",
-  "notes": "Safer Delete, Ctrl+S and Ctrl+Z, offline activation, Space Planning import checks, consistent wording.",
+  "notes": "What's new in 1.0.4.91:\n- Start-up check that PlanExc's own files are signed\n- Space Planning menus tidied (Object names, Draw shape, Insert)\n- No more flickering ribbon buttons\n- Buttons always fit inside their window at any display scaling",
   "published": "2026-12-07"
 }
