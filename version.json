@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4.91",
-  "build": "04CN",
+  "version": "1.0.4.92",
+  "build": "04CO",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/tag/build04cn-1.0.4.91",
-  "sha256": "aa5b725792207ad469b9fa2dbfe0463daa68beb9abdbc3a297a9360a70d8e504",
-  "notes": "What's new in 1.0.4.91:\n- Start-up check that PlanExc's own files are signed\n- Space Planning menus tidied (Object names, Draw shape, Insert)\n- No more flickering ribbon buttons\n- Buttons always fit inside their window at any display scaling",
-  "published": "2026-12-07"
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/tag/build04co-1.0.4.92",
+  "sha256": "7e6c810c2699a15104f82f84143113b17ae2dde6d106789e9bb3cf3acd7d20a9",
+  "notes": "What's new in 1.0.4.92:\n- Georeference plot plans with 4 known points (no distortion)\n- Move a shape's vertex or centre to an exact coordinate\n- Quick Plan custom curve\n- Start-up signature check paused until the full release",
+  "published": "2026-12-08"
 }
