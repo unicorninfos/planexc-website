@@ -2,7 +2,7 @@
   "version": "1.0.4.95",
   "build": "04CT",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/tag/build04ct-1.0.4.95",
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04ct-1.0.4.95/PlanExc_Setup_1.0.4.95.exe",
   "sha256": "bef307041c0cde08b1a7c6824ef40fe37b3795586a6a5a0ba8f81c5c00b6e415",
   "notes": "What's new in 1.0.4.95:\n- Ask PlanExc (Help menu): answers from the Help topics, offline, with numbered steps\n- Help topics reworked: 66 topics with the exact menu and button names\n- Fixed: the selected cell no longer turns black when a project can't be edited\n- Fixed: text that PlanExc updates no longer falls back to an old value",
   "published": "2026-12-09"
