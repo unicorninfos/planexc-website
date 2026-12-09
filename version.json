@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4.96",
-  "build": "04CU",
+  "version": "1.0.4.97",
+  "build": "04CV",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04cu-1.0.4.96/PlanExc_Setup_1.0.4.96.exe",
-  "sha256": "35025de01292a8b6d157b2ab033701a736730450d69c1fbb078fd62298b2250b",
-  "notes": "What's new in 1.0.4.96\nNew: offline trial activation by QR code\nEnhanced: Check for updates downloads the setup directly\nFixed: Download opened the release page",
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04cv-1.0.4.97/PlanExc_Setup_1.0.4.97.exe",
+  "sha256": "850ec3123a5f1d1cdc06b06852e2a83f0b45b6431667170ac2096d27ceadc48f",
+  "notes": "What's new in 1.0.4.97\nNew: rewards for reporting problems (Help › Report a problem)\nNew: trials run to their end date, even offline\nEnhanced: faster Ask AI and activation on networks with broken IPv6\nFixed: Ask AI showing nothing while it waited",
   "published": "2026-12-09"
 }
