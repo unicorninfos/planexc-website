@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4.95",
-  "build": "04CT",
+  "version": "1.0.4.96",
+  "build": "04CU",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04ct-1.0.4.95/PlanExc_Setup_1.0.4.95.exe",
-  "sha256": "bef307041c0cde08b1a7c6824ef40fe37b3795586a6a5a0ba8f81c5c00b6e415",
-  "notes": "What's new in 1.0.4.95\nNew: Ask PlanExc help (Help menu)\nEnhanced: Help topics\nFixed: selected cell turning black; label going back to old text",
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04cu-1.0.4.96/PlanExc_Setup_1.0.4.96.exe",
+  "sha256": "35025de01292a8b6d157b2ab033701a736730450d69c1fbb078fd62298b2250b",
+  "notes": "What's new in 1.0.4.96\nNew: offline trial activation by QR code\nEnhanced: Check for updates downloads the setup directly\nFixed: Download opened the release page",
   "published": "2026-12-09"
 }
