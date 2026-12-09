@@ -301,14 +301,27 @@ table.cmp{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}
     <a class="btn btn-primary" href="trial.html">Free trial</a>
   </div>
 </nav>
-<header class="phero"><div class="wrap"><h1>Activate offline.</h1><p>Instant response code for PCs without internet access.</p></div></header>
+<header class="phero"><div class="wrap"><h1 id="ptitle">Activate offline.</h1><p id="psub">Instant response code for PCs without internet access.</p></div></header>
 <section><div class="wrap" style="max-width:760px">
+<div id="trial" class="atrial" hidden>
+ <div id="tmsg" class="amsg" role="status">Starting your trial...</div>
+ <div id="tout" hidden>
+  <p class="tlabel">Your trial key</p>
+  <div id="tkey" class="tkey" aria-label="Trial key"></div>
+  <p class="tnext">On your PC, type this key into the <b>Start your trial offline</b> window and click <b>Activate</b>. It works only on the PC that showed the QR code.</p>
+  <div class="trow"><button class="btn btn-primary" type="button" id="tcopy">Copy key</button></div>
+  <label for="tmail" class="tlab">Email me this key <small>(to type it on the PC from your inbox)</small></label>
+  <div class="trow"><input id="tmail" type="email" autocomplete="email" placeholder="you@company.com"><button class="btn btn-line" type="button" id="tsend">Email me this key</button></div>
+  <div id="tsent" class="amsg" role="status"></div>
+ </div>
+</div>
+<div id="paste">
 <div class="prose">
  <p>For PCs that cannot reach our licence server. In PlanExc, open <b>Help &gt; Licence &gt; Activate offline</b> and scan the QR code with your phone, or paste the request code below.</p>
 </div>
 <form id="actf" class="actf" novalidate>
- <label for="code">Request or deactivation code</label>
- <textarea id="code" rows="4" spellcheck="false" autocomplete="off" placeholder="PXR1-..."></textarea>
+ <label for="code">Request, trial or deactivation code</label>
+ <textarea id="code" rows="4" spellcheck="false" autocomplete="off" placeholder="PXR1-... / PXT1-... / PXD1-..."></textarea>
  <label for="mail">Email me the code too <small>(optional)</small></label>
  <input id="mail" type="email" autocomplete="email" placeholder="you@company.com">
  <button class="btn btn-primary" type="submit">Get response code</button>
@@ -321,20 +334,44 @@ table.cmp{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}
  <li><b>Then:</b> paste the response code into PlanExc. It works only on the PC that made the request.</li>
  <li><b>Help:</b> <a href="mailto:support@planexc.com">support@planexc.com</a></li></ul>
 </div>
+</div>
 </div></section>
 <style>.actf{display:grid;gap:10px;margin-top:24px}.actf label{font-weight:600;font-size:14px}.actf small{color:var(--muted);font-weight:400}
 .actf textarea,.actf input{width:100%;font:15px/1.5 ui-monospace,Consolas,monospace;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--text)}
 .actf input{font-family:var(--fb)}.actf .btn{justify-self:start;margin-top:6px}
-.amsg{min-height:22px;font-size:15px}.amsg.ok{color:#0a7d55}.amsg.err{color:#b42318}.aout{display:grid;gap:10px}.aout[hidden]{display:none}.actf button{font-family:var(--fb)}.aout textarea{background:var(--bg-2)}</style>
+.amsg{min-height:22px;font-size:15px}.amsg.ok{color:#0a7d55}.amsg.err{color:#b42318}.aout{display:grid;gap:10px}.aout[hidden]{display:none}.actf button{font-family:var(--fb)}.aout textarea{background:var(--bg-2)}
+.atrial{display:grid;gap:12px;margin-top:8px}.atrial[hidden],#tout[hidden]{display:none}#tout{display:grid;gap:12px}
+.tlabel{margin:0;font-weight:600;font-size:14px;color:var(--muted)}
+.tkey{font:700 clamp(22px,6.4vw,34px)/1.25 ui-monospace,Consolas,monospace;letter-spacing:.06em;padding:18px 16px;border:2px solid var(--line);border-radius:12px;background:var(--bg-2);text-align:center;user-select:all}.tkey span{display:inline-block;white-space:nowrap}
+.tnext{margin:0;font-size:15px}.trow{display:flex;gap:10px;flex-wrap:wrap}.trow input{flex:1 1 220px;font:15px var(--fb);padding:12px;border:1px solid var(--line);border-radius:10px}
+.tlab{font-weight:600;font-size:14px;margin-top:6px}.tlab small{color:var(--muted);font-weight:400}.atrial button{font-family:var(--fb)}</style>
 <script>
 (function(){
  var API='https://unicorninfo.com/api/planexc/offline';
  var f=document.getElementById('actf'),c=document.getElementById('code'),m=document.getElementById('mail'),msg=document.getElementById('msg'),out=document.getElementById('out'),resp=document.getElementById('resp');
  var r=new URLSearchParams(location.search).get('r'); if(r){c.value=r;}
  function say(t,k){msg.textContent=t;msg.className='amsg '+(k||'');}
+ var d=new URLSearchParams(location.search).get('d');
+ if(d&&/^PXT1/i.test(d.replace(/[\s\-]/g,''))){
+  document.getElementById('paste').hidden=true;document.getElementById('trial').hidden=false;
+  document.getElementById('ptitle').textContent='Your PlanExc trial.';document.getElementById('psub').textContent='Your trial key, for the PC that showed the QR code.';
+  var tmsg=document.getElementById('tmsg'),tout=document.getElementById('tout'),tkey=document.getElementById('tkey'),tmail=document.getElementById('tmail'),tsend=document.getElementById('tsend'),tsent=document.getElementById('tsent');
+  function tsay(el,t,k){el.textContent=t;el.className='amsg '+(k||'');}
+  function ask(email){return fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:d,email:email||''})}).then(function(x){return x.json();});}
+  ask('').then(function(r){
+    if(r.error||!r.response){tsay(tmsg,r.error||r.message||'This code could not be read. Scan the QR code again.','err');return;}
+    tkey.textContent='';r.response.split('-').forEach(function(g,i,all){var sp=document.createElement('span');sp.textContent=g+(i<all.length-1?'-':'');tkey.appendChild(sp);});tout.hidden=false;if(r.email)tmail.value=r.email;
+    tsay(tmsg,'Your trial is ready'+(r.expiry?' and runs until '+r.expiry:'')+'.','ok');
+  }).catch(function(){tsay(tmsg,'Could not reach the licence server. Check the phone\'s internet and reload this page.','err');});
+  document.getElementById('tcopy').onclick=function(){try{navigator.clipboard.writeText(tkey.textContent);tsay(tsent,'Key copied.','ok');}catch(e){tsay(tsent,'Select the key and copy it.','err');}};
+  tsend.onclick=function(){var e=tmail.value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)){tsay(tsent,'Enter a valid email.','err');return;}
+    tsend.disabled=true;tsay(tsent,'Sending...');
+    ask(e).then(function(r){if(r.error){tsay(tsent,r.error,'err');return;}tsay(tsent,r.mailed?'Sent to '+e+'. Check your inbox (and spam).':'The email could not be sent now. Copy the key instead, or try again later.',r.mailed?'ok':'err');})
+     .catch(function(){tsay(tsent,'Could not reach the licence server. Try again.','err');}).finally(function(){tsend.disabled=false;});};
+ }
  document.getElementById('copy').onclick=function(){resp.select();try{navigator.clipboard.writeText(resp.value);}catch(e){document.execCommand('copy');}say('Copied. Paste it into PlanExc.','ok');};
  f.addEventListener('submit',function(e){e.preventDefault();out.hidden=true;
-  var code=c.value.trim(); if(!/^PX[RD]1/i.test(code.replace(/\s/g,''))){say('Paste the whole code from PlanExc. It starts with PXR1 or PXD1.','err');return;}
+  var code=c.value.trim(); if(!/^PX[RDT]1/i.test(code.replace(/\s/g,''))){say('Paste the whole code from PlanExc. It starts with PXR1, PXT1 or PXD1.','err');return;}
   var b=f.querySelector('button[type=submit]');b.disabled=true;say('Checking...');
   fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({code:code,email:m.value.trim()})})
    .then(function(x){return x.json();})
