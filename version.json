@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4.97",
-  "build": "04CV",
+  "version": "1.0.4.98",
+  "build": "04CW",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04cv-1.0.4.97/PlanExc_Setup_1.0.4.97.exe",
-  "sha256": "850ec3123a5f1d1cdc06b06852e2a83f0b45b6431667170ac2096d27ceadc48f",
-  "notes": "What's new in 1.0.4.97\nNew: rewards for reporting problems (Help › Report a problem)\nNew: trials run to their end date, even offline\nEnhanced: faster Ask AI and activation on networks with broken IPv6\nFixed: Ask AI showing nothing while it waited",
-  "published": "2026-12-09"
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04cw-1.0.4.98/PlanExc_Setup_1.0.4.98.exe",
+  "sha256": "9fea1f0b7de394747d6403a359aac173cf07880cd6a41c21486b3c84386b48b5",
+  "notes": "What's new in 1.0.4.98\nFixed: the Ask AI answer could be covered by a help topic\nEnhanced: Ask AI answers are step-by-step methods in PlanExc\nEnhanced: Ask AI walks you through planning a tower, road or plant project",
+  "published": "2026-12-10"
 }
