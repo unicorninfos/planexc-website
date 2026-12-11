@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5.0",
-  "build": "05C",
+  "version": "1.0.5.1",
+  "build": "05D",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05c-1.0.5.0/PlanExc_Setup_1.0.5.0.exe",
-  "sha256": "f3e685a70a213d7e7cea5db6b69be4b88b28afeab5580da4de12e3cd4bf1f444",
-  "notes": "What's new in 1.0.5.0\nNew: Ask AI answers with feature cards, icons and a general-practice summary\nEnhanced: the licence is tied to the PC's motherboard\nFixed: Fix Plan and Monitor asks for confirmation once\nFixed: Activity table columns end at the Gantt split",
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05d-1.0.5.1/PlanExc_Setup_1.0.5.1.exe",
+  "sha256": "bbe7ee6c0ba336bb256908470910baed7bd37869414de1e91de55ef13d680282",
+  "notes": "What's new in 1.0.5.1\nEnhanced: offline activation is for trials only, with a clear message on the I have a key tab\nEnhanced: Help and Ask AI explain offline trials and licence keys",
   "published": "2026-12-11"
 }
