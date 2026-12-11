@@ -1,9 +1,9 @@
 {
-  "version": "1.0.4.98",
-  "build": "04CW",
+  "version": "1.0.5.0",
+  "build": "05C",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build04cw-1.0.4.98/PlanExc_Setup_1.0.4.98.exe",
-  "sha256": "9fea1f0b7de394747d6403a359aac173cf07880cd6a41c21486b3c84386b48b5",
-  "notes": "What's new in 1.0.4.98\nFixed: the Ask AI answer could be covered by a help topic\nEnhanced: Ask AI answers are step-by-step methods in PlanExc\nEnhanced: Ask AI walks you through planning a tower, road or plant project",
-  "published": "2026-12-10"
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05c-1.0.5.0/PlanExc_Setup_1.0.5.0.exe",
+  "sha256": "f3e685a70a213d7e7cea5db6b69be4b88b28afeab5580da4de12e3cd4bf1f444",
+  "notes": "What's new in 1.0.5.0\nNew: Ask AI answers with feature cards, icons and a general-practice summary\nEnhanced: the licence is tied to the PC's motherboard\nFixed: Fix Plan and Monitor asks for confirmation once\nFixed: Activity table columns end at the Gantt split",
+  "published": "2026-12-11"
 }
