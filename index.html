@@ -91,10 +91,6 @@ h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;color:var(--ink)}
 .card p{color:var(--muted);font-size:15px}
 
 .control{background:var(--bg-2)}
-.ai-sec{background:#fff}
-.ai-note{font-size:12.5px;color:var(--muted);margin-top:18px}
-.ai-chat{background:#F3F6FA;border-radius:10px;padding:10px 12px;font-size:13.5px;margin-bottom:14px;color:#2A3547}
-.ai-chat b{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-bottom:3px}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .checks{list-style:none;margin-top:26px}
 .checks li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
@@ -240,6 +236,63 @@ footer nav{position:static}
   nav .btn{display:none}
   .g-row{grid-template-columns:80px 1fr}
 }
+
+/* ---- Build with Claude ---- */
+.newpill{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:6px 14px 6px 6px;border-radius:99px;background:rgba(46,196,196,.10);border:1px solid rgba(46,196,196,.35);color:#CFF7F3;font-size:13.5px;font-weight:600;transition:.2s}
+.newpill b{background:var(--teal);color:#04101A;border-radius:99px;padding:3px 10px;font-size:11.5px;letter-spacing:.06em}
+.newpill:hover{border-color:var(--teal);color:#fff}
+.ai{position:relative;overflow:hidden;color:#E8EEF6;padding:110px 0 120px;background:radial-gradient(900px 500px at 85% 10%,rgba(46,196,196,.16),transparent 60%),radial-gradient(800px 600px at 0% 100%,rgba(0,56,224,.22),transparent 60%),var(--navy)}
+.ai .kicker{color:var(--teal)}
+.ai-head{max-width:820px;margin:0 auto 54px;text-align:center}
+.ai h2{font-size:clamp(36px,5vw,62px);line-height:1.05;color:#fff}
+.ai h2 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#8ff0e6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ai-head p{font-size:18px;color:#AFC0D4;margin-top:18px}
+.ai-demo{display:grid;grid-template-columns:.85fr 1.4fr;gap:22px;align-items:stretch;max-width:1060px;margin:0 auto}
+.ai-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:22px;backdrop-filter:blur(6px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.ai-lbl{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#7F93AB;font-weight:700;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+.ai-lbl i{font-style:normal;color:var(--teal);letter-spacing:.04em;text-transform:none;font-weight:600}
+.ai-bubble{background:rgba(46,196,196,.10);border:1px solid rgba(46,196,196,.28);border-radius:14px 14px 14px 4px;padding:14px 16px;font-size:15px;line-height:1.55;color:#EAF7F7;min-height:128px}
+.ai-bubble .cur{display:inline-block;width:2px;height:1em;background:var(--teal);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.ai-reply{margin-top:14px;font-size:13.5px;color:#9FB2C8;opacity:0;transition:.5s}
+.ai-reply.on{opacity:1}
+.ai-reply b{color:#fff;font-weight:600}
+.ai-cmp{margin-top:20px;border-top:1px solid rgba(255,255,255,.08);padding-top:16px;font-size:12.5px;color:#8DA0B7}
+.ai-cmp div{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:10px;margin-top:8px}
+.ai-cmp s{display:block;height:8px;border-radius:99px;background:#3A4A60;text-decoration:none}
+.ai-cmp .fast{width:12%;background:var(--teal);box-shadow:0 0 14px rgba(46,196,196,.6)}
+.ai-gantt .row{display:grid;grid-template-columns:150px 1fr;align-items:center;gap:12px;padding:7px 0;border-top:1px solid rgba(255,255,255,.06);font-size:13px;opacity:0;transform:translateX(-8px);transition:.45s}
+.ai-gantt .row.on{opacity:1;transform:none}
+.ai-gantt .row.sum{font-weight:700;color:#fff;border-top:0}
+.ai-gantt .row.det{padding-left:16px;color:#9FB2C8;font-size:12.5px}
+.ai-gantt .track{position:relative;height:12px}
+.ai-gantt .bar{position:absolute;top:0;height:12px;border-radius:4px;background:linear-gradient(90deg,#2EC4C4,#5FE0D6);width:0;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.ai-gantt .sum .bar{background:#E8EEF6;height:6px;top:3px}
+.ai-gantt .det .bar{background:rgba(46,196,196,.35);border:1px dashed rgba(46,196,196,.8);height:10px;top:1px}
+.ai-gantt .crit .bar{background:linear-gradient(90deg,#FF6B6B,#FF9B7A)}
+.ai-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;opacity:0;transition:.5s}
+.ai-chips.on{opacity:1}
+.ai-chips span{font-size:12px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#CFDBEA}
+.ai-apply{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:12px 14px;border-radius:12px;background:#fff;color:var(--ink);opacity:0;transform:translateY(8px);transition:.5s}
+.ai-apply.on{opacity:1;transform:none}
+.ai-apply b{font-size:14px}
+.ai-apply small{display:block;color:var(--muted);font-size:12px}
+.ai-apply em{font-style:normal;background:var(--teal);color:#04101A;font-weight:700;font-size:13px;padding:8px 16px;border-radius:8px;transition:.3s}
+.ai-apply.go em{box-shadow:0 0 0 6px rgba(46,196,196,.25)}
+.ai-vals{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1060px;margin:56px auto 0}
+.ai-val{border-radius:16px;padding:24px 22px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.10)}
+.ai-val .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(46,196,196,.14);color:var(--teal);margin-bottom:16px}
+.ai-val h3{font-size:19px;color:#fff;line-height:1.25;margin-bottom:8px}
+.ai-val p{font-size:14.5px;color:#A9BACD}
+.ai-steps{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:48px auto 0;max-width:1060px}
+.ai-step{display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.12);font-size:14.5px;color:#DCE6F2}
+.ai-step b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#04101A;font-size:13px}
+.ai-arrow{color:#4E627B;font-size:20px}
+.ai-foot{text-align:center;margin-top:40px}
+.ai-foot p{color:#8DA0B7;font-size:13.5px;max-width:700px;margin:16px auto 0}
+.ai-foot p b{color:#CFDBEA;font-weight:600}
+@media (max-width:900px){.ai-demo{grid-template-columns:1fr}.ai-vals{grid-template-columns:1fr 1fr}.ai-gantt .row{grid-template-columns:118px 1fr}}
+@media (max-width:560px){.ai-vals{grid-template-columns:1fr}.ai-arrow{display:none}.ai{padding:80px 0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 <script type="application/ld+json">
@@ -286,9 +339,9 @@ footer nav{position:static}
   <div class="wrap">
     <a class="logo" href="#"><img class="logo-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjU0IDEyNTQiIHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiPgogIDxyZWN0IHdpZHRoPSIxMjU0IiBoZWlnaHQ9IjEyNTQiIHJ4PSI5NCIgcnk9Ijk0IiBmaWxsPSIjMDAzOEUwIi8+CiAgPHBvbHlnb24gcG9pbnRzPSI1NjYsMTUzIDg1MywzMTggODUzLDYzNiA2MzksNzU3IDYzOSw0MzcgMzQ5LDI3NCIgZmlsbD0iI0ZGRkZGRiIvPgogIDxwb2x5Z29uIHBvaW50cz0iNjAzLDQ1OCA2MDMsMTA3OSAzOTcsOTU4IDM5Niw1NzgiIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+Cg==" alt="PlanExc logo" width="34" height="34"><span class="lw"><b style="font-weight:inherit">Plan<span>Exc</span><sup class="tmk">™</sup></b><small class="tag">Plan excellent.</small></span></a>
     <div class="menu">
+      <a href="#ai">Build with Claude</a>
       <a href="#problems">Problems we solve</a>
       <a href="#standout">Why PlanExc</a>
-      <a href="#ai">Build with Claude</a>
       <a href="features.html">Features</a>
       <a href="compare.html">PlanExc or PlanXcel</a>
       <a href="pricing.html">Pricing</a>
@@ -301,6 +354,7 @@ footer nav{position:static}
 <header class="hero">
   <div class="wrap">
     <div>
+      <a class="newpill" href="#ai"><b>NEW</b>Build your schedule with Claude, in minutes →</a>
       <div class="eyebrow"><i></i>Simple to plan. Excellent to deliver.</div>
       <h1>Planning made clear.<br><em>Decisions made easy.</em></h1>
       <p class="lead">Build your schedule faster, go down to the finest detail and see exactly how work is rolling out. PlanExc takes the heavy lifting off the planner, so you can think, analyse and protect the finish date.</p>
@@ -334,6 +388,52 @@ footer nav{position:static}
     <div class="step"><b>06</b>Reports</div>
   </div>
 </div>
+
+<section class="ai" id="ai">
+  <div class="wrap">
+    <div class="ai-head reveal">
+      <div class="kicker">New · Build your schedule with Claude</div>
+      <h2>Days of planning.<br><em>Drafted in minutes.</em></h2>
+      <p>Describe your project in plain words. Claude builds the full schedule in PlanExc: the WBS, activities, links and calendars, plus the detail plan of items, stages and resources underneath. You review it, and nothing changes until you click Apply.</p>
+    </div>
+
+    <div class="ai-demo reveal" id="aidemo">
+      <div class="ai-card">
+        <div class="ai-lbl">You, in Claude</div>
+        <div class="ai-bubble"><span id="aitype"></span><span class="cur"></span></div>
+        <div class="ai-reply" id="aireply"><b>Claude:</b> Draft ready in PlanExc. Please review it before you apply.</div>
+        <div class="ai-cmp">Time to a first full draft
+          <div><span>By hand</span><s></s></div>
+          <div><span>With Claude</span><s class="fast"></s></div>
+        </div>
+      </div>
+      <div class="ai-card ai-gantt">
+        <div class="ai-lbl">PlanExc · Review AI draft <i id="aistat">Drafting…</i></div>
+        <div class="row sum"><span>Tower A · G+5</span><div class="track"><i class="bar" data-l="0" data-w="100"></i></div></div><div class="row "><span>Piling</span><div class="track"><i class="bar" data-l="0" data-w="16"></i></div></div><div class="row "><span>Substructure</span><div class="track"><i class="bar" data-l="13" data-w="21"></i></div></div><div class="row crit"><span>Frame L1 – L6</span><div class="track"><i class="bar" data-l="30" data-w="38"></i></div></div><div class="row det"><span>Columns · 6 floors</span><div class="track"><i class="bar" data-l="30" data-w="32"></i></div></div><div class="row det"><span>Slabs · 6 floors</span><div class="track"><i class="bar" data-l="36" data-w="32"></i></div></div><div class="row "><span>MEP</span><div class="track"><i class="bar" data-l="48" data-w="38"></i></div></div><div class="row crit"><span>Finishes and handover</span><div class="track"><i class="bar" data-l="64" data-w="36"></i></div></div>
+        <div class="ai-chips" id="aichips"><span>18 activities</span><span>24 links</span><span>6-day calendar</span><span>72 items · 5 stages each</span><span>Labour on stages</span></div>
+        <div class="ai-apply" id="aiapply"><div><b>Review AI draft</b><small>Nothing is in your project yet</small></div><em>Apply</em></div>
+      </div>
+    </div>
+
+    <div class="ai-vals">
+      <div class="ai-val reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Minutes, not days</h3><p>A full first draft in minutes. Planners spend their time checking the logic, not typing rows.</p></div>
+      <div class="ai-val reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><h3>Anyone can start</h3><p>Never built a schedule? Describe the job as you would to a colleague. Claude turns it into a working plan.</p></div>
+      <div class="ai-val reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h18M7 12h10M10 18h4"/></svg></div><h3>Lean schedule, full detail</h3><p>The master schedule stays high level. The detail goes into items and stages underneath, all linked.</p></div>
+      <div class="ai-val reveal"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>Your team stays in control</h3><p>Claude only drafts. Drafts only add; they never change or delete your work. Undo AI change takes them back out.</p></div>
+    </div>
+
+    <div class="ai-steps reveal">
+      <div class="ai-step"><b>1</b>Describe it in Claude</div><span class="ai-arrow">→</span>
+      <div class="ai-step"><b>2</b>Check it in Review AI draft</div><span class="ai-arrow">→</span>
+      <div class="ai-step"><b>3</b>Apply, or Discard</div>
+    </div>
+
+    <div class="ai-foot reveal">
+      <a class="btn btn-primary" href="trial.html">Try it free for 30 days</a>
+      <p>You choose what Claude can see in <b>Settings › Claude connector</b>: Off, Structure only or Full. Rates and costs are shared only if you tick <b>Include rates and costs</b>. Uses your own Claude account. Claude is a product of Anthropic; PlanExc is not affiliated with Anthropic. The demo above is an example.</p>
+    </div>
+  </div>
+</section>
 
 <section class="probs" id="problems">
   <div class="wrap">
@@ -463,34 +563,6 @@ footer nav{position:static}
       <div class="r-row"><span>Column C-15 · Shutter</span><span><s>—</s></span><b>Started 02 Dec</b></div>
       <div class="r-row"><span>Slab S-2 · Pour</span><span><s>0%</s></span><b>35%</b></div>
       <div class="r-act"><div style="background:var(--teal);color:#04101A">Accept</div><div style="border:1px solid var(--line)">Review each</div></div>
-    </div>
-  </div>
-</section>
-
-<section class="ai-sec" id="ai">
-  <div class="wrap split">
-    <div class="reveal">
-      <div class="kicker">New in 1.0.5.3 · Build with Claude</div>
-      <h2>Describe the project. Claude drafts the plan.</h2>
-      <p style="color:var(--muted);font-size:17px;margin-top:14px">Connect PlanExc to Claude on your PC. Ask in plain words, and Claude drafts the WBS, activities, links, calendars, models, items and resources. Nothing reaches your project until you review it and click Apply.</p>
-      <ul class="checks">
-        <li>Claude writes only a draft. You check it in <b>Review AI draft</b>, then Apply or Discard</li>
-        <li><b>Undo AI change</b> takes an applied draft back out</li>
-        <li>Drafts only add. They never change or delete what is already in your plan</li>
-        <li>You choose what Claude can see in <b>Settings › Claude connector</b>: Off, Structure only or Full</li>
-        <li>Rates and costs stay hidden unless you tick <b>Include rates and costs</b></li>
-      </ul>
-      <p class="ai-note">Uses your own Claude account. Claude is a product of Anthropic; PlanExc is not affiliated with Anthropic.</p>
-    </div>
-    <div class="review reveal">
-      <div class="ai-chat"><b>You, in Claude</b>In PlanExc, add a WBS for Tower A with piling, substructure and frame, and link the activities.</div>
-      <h4>Review AI draft <span>Not applied</span></h4>
-      <div class="r-row h"><span>Part</span><span>Action</span><span>Count</span></div>
-      <div class="r-row"><span>WBS · Tower A</span><span>Add</span><b>4</b></div>
-      <div class="r-row"><span>Activities</span><span>Add</span><b>18</b></div>
-      <div class="r-row"><span>Links</span><span>Add</span><b>21</b></div>
-      <div class="r-act"><div style="background:var(--teal);color:#04101A">Apply</div><div style="border:1px solid var(--line)">Discard</div></div>
-      <p class="ai-note" style="margin-top:12px">Example only.</p>
     </div>
   </div>
 </section>
@@ -687,6 +759,27 @@ document.querySelectorAll('.pc').forEach(function(c){
   requestAnimationFrame(frame);
 })();
 
+</script>
+<script>
+(function(){
+var demo=document.getElementById('aidemo');if(!demo)return;
+var txt="Plan a G+5 residential tower: piling, substructure, RCC frame, MEP and finishes. 6-day week. Detail the frame by floor, with columns and slabs.";
+var T=document.getElementById('aitype'),R=document.getElementById('aireply'),C=document.getElementById('aichips'),A=document.getElementById('aiapply'),S=document.getElementById('aistat');
+var rows=demo.querySelectorAll('.ai-gantt .row'),timers=[],running=false;
+var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+function at(ms,f){timers.push(setTimeout(f,ms))}
+function show(r,on){r.classList.toggle('on',on);var b=r.querySelector('.bar');b.style.left=b.dataset.l+'%';b.style.width=on?b.dataset.w+'%':'0'}
+function final(){T.textContent=txt;R.classList.add('on');rows.forEach(function(r){show(r,true)});C.classList.add('on');A.classList.add('on');S.textContent='Ready to review'}
+function reset(){timers.forEach(clearTimeout);timers=[];T.textContent='';R.classList.remove('on');rows.forEach(function(r){show(r,false)});C.classList.remove('on');A.classList.remove('on','go');S.textContent='Waiting…'}
+function run(){reset();var t=0;for(var i=1;i<=txt.length;i++){(function(i){at(t,function(){T.textContent=txt.slice(0,i)})})(i);t+=22}
+ t+=400;at(t,function(){S.textContent='Drafting…'});
+ rows.forEach(function(r,i){at(t+200+i*330,function(){show(r,true)})});t+=200+rows.length*330+300;
+ at(t,function(){C.classList.add('on')});at(t+500,function(){A.classList.add('on');R.classList.add('on');S.textContent='Ready to review'});
+ at(t+1400,function(){A.classList.add('go')});at(t+6500,run)}
+if(reduce||!('IntersectionObserver' in window)){final();return}
+new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!running){running=true;run()}else if(!e.isIntersecting&&running){running=false;reset();final()}})},{threshold:.35}).observe(demo);
+final();
+})();
 </script>
 </body>
 </html>
