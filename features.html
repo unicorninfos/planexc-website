@@ -236,6 +236,115 @@ footer nav{position:static}
   nav .btn{display:none}
   .g-row{grid-template-columns:80px 1fr}
 }
+
+/* ---- Build with Claude ---- */
+.newpill{display:inline-flex;align-items:center;gap:10px;margin-bottom:22px;padding:6px 14px 6px 6px;border-radius:99px;background:rgba(46,196,196,.10);border:1px solid rgba(46,196,196,.35);color:#CFF7F3;font-size:13.5px;font-weight:600;transition:.2s}
+.newpill b{background:var(--teal);color:#04101A;border-radius:99px;padding:3px 10px;font-size:11.5px;letter-spacing:.06em}
+.newpill:hover{border-color:var(--teal);color:#fff}
+.ai{position:relative;overflow:hidden;color:#E8EEF6;padding:110px 0 120px;background:radial-gradient(900px 500px at 85% 10%,rgba(46,196,196,.16),transparent 60%),radial-gradient(800px 600px at 0% 100%,rgba(0,56,224,.22),transparent 60%),var(--navy)}
+.ai .kicker{color:var(--teal)}
+.ai-head{max-width:820px;margin:0 auto 54px;text-align:center}
+.ai h2{font-size:clamp(36px,5vw,62px);line-height:1.05;color:#fff}
+.ai h2 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#8ff0e6);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ai-head p{font-size:18px;color:#AFC0D4;margin-top:18px}
+.ai-demo{display:grid;grid-template-columns:1fr;gap:22px;align-items:stretch;max-width:1060px;margin:0 auto}
+.ai-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:22px;backdrop-filter:blur(6px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.ai-lbl{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#7F93AB;font-weight:700;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
+.ai-lbl i{font-style:normal;color:var(--teal);letter-spacing:.04em;text-transform:none;font-weight:600}
+.ai-bubble{background:rgba(46,196,196,.10);border:1px solid rgba(46,196,196,.28);border-radius:14px 14px 14px 4px;padding:14px 16px;font-size:15px;line-height:1.55;color:#EAF7F7;min-height:128px}
+.ai-bubble .cur{display:inline-block;width:2px;height:1em;background:var(--teal);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.ai-reply{margin-top:14px;font-size:13.5px;color:#9FB2C8;opacity:0;transition:.5s}
+.ai-reply.on{opacity:1}
+.ai-reply b{color:#fff;font-weight:600}
+.ai-cmp{margin-top:20px;border-top:1px solid rgba(255,255,255,.08);padding-top:16px;font-size:12.5px;color:#8DA0B7}
+.ai-cmp div{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:10px;margin-top:8px}
+.ai-cmp s{display:block;height:8px;border-radius:99px;background:#3A4A60;text-decoration:none}
+.ai-cmp .fast{width:12%;background:var(--teal);box-shadow:0 0 14px rgba(46,196,196,.6)}
+.ai-ask{display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:start}
+.ai-ask .ai-bubble{min-height:0}
+.ai-ask .ai-reply{margin-top:26px}
+.ai-scroll{overflow-x:auto}
+.ai-tbl{min-width:860px}
+.ai-tbl .row{display:grid;grid-template-columns:44px 56px 1fr 40px 76px 76px 36%;align-items:center;gap:0 10px;padding:5px 8px;font-size:12.5px;color:#DCE6F2;opacity:0;transform:translateX(-8px);transition:.35s;border-left:4px solid var(--c);border-top:1px solid rgba(255,255,255,.05)}
+.ai-tbl .row.on,.ai-tbl .row.hd{opacity:1;transform:none}
+.ai-tbl .row>span:nth-child(n+4){text-align:right;font-variant-numeric:tabular-nums;color:#9FB2C8}
+.ai-tbl .row>span:nth-child(4){text-align:center}
+.ai-tbl .hd{border-left-color:transparent;color:#7F93AB;font-size:11px;text-transform:uppercase;letter-spacing:.08em;border-top:0}
+.ai-tbl .hd>span{color:#7F93AB!important}
+.ai-tbl .lv1{font-weight:800;color:#fff;background:rgba(255,255,255,.07);border-radius:6px 6px 0 0}
+.ai-tbl .lv2{font-weight:700;color:#fff;background:color-mix(in srgb,var(--c) 22%,transparent);margin-top:6px}
+.ai-tbl .lv2>span:first-child{color:var(--c)}
+.ai-tbl .act{background:color-mix(in srgb,var(--c) 6%,transparent)}
+.ai-tbl .act>span:nth-child(1){color:color-mix(in srgb,var(--c) 70%,#fff);font-size:11.5px}
+.ai-tbl .act>span:nth-child(2){color:#9FB2C8;font-size:11.5px}
+.ai-tbl .act>span:nth-child(3){padding-left:12px}
+.ai-tbl .track{position:relative;height:12px}
+.ai-tbl .scale{display:flex;justify-content:space-between;height:auto}
+.ai-tbl .scale i{font-style:normal;font-size:10.5px;letter-spacing:0;text-transform:none}
+.ai-tbl .bar{position:absolute;top:1px;height:10px;border-radius:3px;background:var(--c);width:0;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.ai-tbl .lv1 .bar,.ai-tbl .lv2 .bar{height:5px;top:4px;border-radius:1px}
+.ai-tbl .lv2 .bar:before,.ai-tbl .lv2 .bar:after{content:"";position:absolute;top:0;width:3px;height:9px;background:var(--c)}
+.ai-tbl .lv2 .bar:after{right:0}
+.dpb{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.06em;padding:1px 5px;border-radius:4px;background:#0038E0;color:#fff;vertical-align:1px;margin-left:4px}
+.ai-chips span i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:0}
+.ai-more{max-width:1060px;margin:56px auto 0}
+.ai-more-h{text-align:center;margin-bottom:24px}
+.ai-more-h h3{font-size:clamp(24px,3vw,34px);color:#fff}
+.ai-more-h p{color:#9FB2C8;margin-top:8px}
+.ai-two{display:grid;grid-template-columns:1fr 1.25fr;gap:20px}
+.ai-way{border-radius:16px;padding:24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10)}
+.ai-tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.ai-way h4{font-size:20px;color:#fff;font-family:var(--fh);margin-bottom:12px}
+.ai-q{font-size:14px;color:#EAF7F7;background:rgba(46,196,196,.10);border:1px solid rgba(46,196,196,.28);border-radius:12px 12px 12px 4px;padding:10px 14px;margin-bottom:12px}
+.ai-way p{font-size:14px;color:#A9BACD}
+.ai-mini{margin-top:14px;font-size:13px;color:#DCE6F2;padding:10px 12px;border-radius:8px;border-left:4px solid #2EC4C4;background:rgba(46,196,196,.08)}
+.ai-mini span{color:#2EC4C4;font-weight:700;margin-right:6px}
+.ai-items{margin-top:14px;display:grid;gap:8px}
+.ai-items div{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.04)}
+.ai-items b{color:#fff;font-weight:600;min-width:150px;font-size:13px}
+.ai-items span{padding:2px 9px;border-radius:99px;background:rgba(46,196,196,.14);color:#7FE3DA;position:relative}
+.ai-items span+span:before{content:"→";position:absolute;left:-11px;color:#4E627B}
+.ai-items span+span{margin-left:8px}
+@media (max-width:900px){.ai-ask,.ai-two{grid-template-columns:1fr}}
+.ai-demo>*,.ai-ask>*,.ai-two>*{min-width:0}
+@media (max-width:640px){.ai-tbl{min-width:0}.ai-tbl .row{grid-template-columns:30px 1fr 42%;font-size:11.5px;padding:5px 6px}.ai-tbl .row>span:nth-child(2),.ai-tbl .row>span:nth-child(4),.ai-tbl .row>span:nth-child(5),.ai-tbl .row>span:nth-child(6){display:none}.ai-tbl .act>span:nth-child(3){padding-left:6px}.ai-items b{min-width:0;width:100%}}
+.ai-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;opacity:0;transition:.5s}
+.ai-chips.on{opacity:1}
+.ai-chips span{font-size:12px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#CFDBEA}
+.ai-apply{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:12px 14px;border-radius:12px;background:#fff;color:var(--ink);opacity:0;transform:translateY(8px);transition:.5s}
+.ai-apply.on{opacity:1;transform:none}
+.ai-apply b{font-size:14px}
+.ai-apply small{display:block;color:var(--muted);font-size:12px}
+.ai-apply em{font-style:normal;background:var(--teal);color:#04101A;font-weight:700;font-size:13px;padding:8px 16px;border-radius:8px;transition:.3s}
+.ai-apply.go em{box-shadow:0 0 0 6px rgba(46,196,196,.25)}
+.ai-vals{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1060px;margin:56px auto 0}
+.ai-val{border-radius:16px;padding:24px 22px;background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,.02));border:1px solid rgba(255,255,255,.10)}
+.ai-val .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:rgba(46,196,196,.14);color:var(--teal);margin-bottom:16px}
+.ai-val h3{font-size:19px;color:#fff;line-height:1.25;margin-bottom:8px}
+.ai-val p{font-size:14.5px;color:#A9BACD}
+.ai-steps{display:flex;justify-content:center;align-items:center;gap:14px;flex-wrap:wrap;margin:48px auto 0;max-width:1060px}
+.ai-step{display:flex;align-items:center;gap:12px;padding:12px 18px;border-radius:99px;border:1px solid rgba(255,255,255,.12);font-size:14.5px;color:#DCE6F2}
+.ai-step b{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;background:var(--teal);color:#04101A;font-size:13px}
+.ai-arrow{color:#4E627B;font-size:20px}
+.ai-foot{text-align:center;margin-top:40px}
+.ai-foot p{color:#8DA0B7;font-size:13.5px;max-width:700px;margin:16px auto 0}
+.ai-foot p b{color:#CFDBEA;font-weight:600}
+@media (max-width:900px){.ai-demo{grid-template-columns:1fr}.ai-vals{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.ai-vals{grid-template-columns:1fr}.ai-arrow{display:none}.ai{padding:80px 0}}
+.ai-card.ai-gantt{background:#fff;border-color:#E3E8EF;color:var(--ink);box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.ai-gantt .ai-lbl{color:#5B6678}.ai-gantt .ai-lbl i{color:#178A8A}
+.ai-gantt .ai-tbl .row{color:#1B2433;border-top-color:#EEF1F5}
+.ai-gantt .ai-tbl .row>span:nth-child(n+4){color:#5B6678}
+.ai-gantt .ai-tbl .lv1{background:#EEF2F7;color:#0B1220}
+.ai-gantt .ai-tbl .lv2{background:color-mix(in srgb,var(--c) 16%,#fff);color:#0B1220}
+.ai-gantt .ai-tbl .lv2>span:first-child,.ai-gantt .ai-tbl .act>span:nth-child(1){color:color-mix(in srgb,var(--c) 70%,#000)}
+.ai-gantt .ai-tbl .act{background:#fff}
+.ai-gantt .ai-tbl .act>span:nth-child(2){color:#5B6678}
+.ai-gantt .ai-chips span{background:#F5F8FB;border-color:#E3E8EF;color:#1B2433}
+.ai-gantt .ai-apply{background:#F1FAFA;border:1px solid #CDEFEF}
+.ai-readmore{display:inline-flex;margin-left:14px;color:var(--teal);font-weight:600;font-size:15px}
+.ai-readmore:hover{color:#8ff0e6}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
 .phero{background:radial-gradient(1000px 500px at 75% 0%,#11304a 0%,transparent 60%),var(--navy);color:#fff;padding:150px 0 70px;position:relative;overflow:hidden}
@@ -302,7 +411,7 @@ table.cmp{width:100%;border-collapse:collapse;min-width:620px;font-size:15px}
   </div>
 </nav>
 <header class="phero"><div class="wrap"><h1>Everything from the master schedule to the site.</h1><p>Simple to plan. Excellent to deliver. Here is what PlanExc gives you.</p></div></header>
-<section class="fsec"><div class="wrap fgrid"><div><div class="kicker">01 · Master schedule</div><h2>Build the schedule fast.</h2><p class="lead2">A clean, high-level schedule with full CPM logic.</p></div><ul class="blist"><li><b>WBS, activities and calendars</b> with links, lags and constraints.</li><li><b>Critical path and Gantt</b>, with critical work shown clearly on the bars.</li><li><b>Baselines</b> with remaining duration and float side by side.</li><li><b>Health Check</b>: 14 DCMA checks plus 7 more, so you know the schedule is sound.</li><li><b>Primavera P6</b>: import and export, and send monthly updates as changes only.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">02 · Detail planning</div><h2>Every detail, without the clutter.</h2><p class="lead2">Keep the master schedule lean. Put the detail where it belongs.</p></div><ul class="blist"><li><b>Items and stages</b> under each activity, from reusable, versioned models.</li><li><b>Collections and phases</b>: group items, give each a phase, and the phases link into an action line. The logic builds itself.</li><li><b>Roll-up</b> from items to collections to activities, always traceable.</li><li><b>Why this date?</b> Right-click any date to see what drives it.</li><li><b>IWP and CWP work packages</b> for construction and installation teams.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">03 · Continuous monitoring</div><h2>See trouble while there is time to act.</h2><p class="lead2">Traffic lights and enablers keep the plan honest.</p></div><ul class="blist"><li><b>Traffic lights</b> on every key column: red, amber and green, with the detail one click away.</li><li><b>Detail Plan Impact</b> shows which items are pushing which activity.</li><li><b>Enabler Chain</b>: pick an activity and see every item and stage that must finish first, monitored at each update.</li><li><b>Validate</b> lists errors and warnings before they reach a report.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">04 · Site updates</div><h2>Updates from site. Control stays with you.</h2><p class="lead2">Site teams report progress. Nothing changes until you approve it.</p></div><ul class="blist"><li><b>Phone page</b> for site engineers, with QR labels to scan an item and stage.</li><li><b>Review old and new values</b> before you accept them.</li><li><b>As On date rules</b> keep every update in the right period.</li><li><b>Full history</b> of who changed what, and when.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">05 · Progress and forecast</div><h2>Plan, actual and forecast side by side.</h2><p class="lead2">Know where you are and where you will land.</p></div><ul class="blist"><li><b>Plan, actual and forecast</b> dates and quantities on one screen.</li><li><b>S-curves and progress history</b> for every level.</li><li><b>Suspend and resume</b> work, with the gap handled correctly.</li><li><b>Start Possible From / Finish Possible By</b> shows what predecessors really allow.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">06 · Space planning</div><h2>Space is a resource too.</h2><p class="lead2">Plan shops, bays, laydown areas and access routes, not just time.</p></div><ul class="blist"><li><b>Object library</b> of blocks for assemblies, equipment and areas.</li><li><b>Animate the plan</b> over time and watch work move through the space.</li><li><b>Clashes flagged</b> the moment two blocks need the same place.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">07 · Resources, cost and cash flow</div><h2>Never run short of cash.</h2><p class="lead2">Cost and money tied to the same plan as the work.</p></div><ul class="blist"><li><b>Resources and quantities</b> spread over time, by item or activity.</li><li><b>Cost, revenue and contract value</b> linked to progress.</li><li><b>Invoicing and expected payments</b> against commitments.</li><li><b>Cash flow forecast</b> that warns you before a gap opens.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">08 · Reports</div><h2>Reports that write themselves.</h2><p class="lead2">From plan to management pack without late nights.</p></div><ul class="blist"><li><b>HTML dashboard</b> that opens in any browser or SharePoint.</li><li><b>Management pack</b> and roll-up reports, ready to share.</li><li><b>Project compare</b> to see exactly what changed between two versions.</li><li><b>Excel export</b> whenever you need the raw numbers.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">09 · Control and security</div><h2>Your data, on your PC.</h2><p class="lead2">Built for planners who are responsible for the numbers.</p></div><ul class="blist"><li><b>One project file</b> (.planx) per project, stored where you choose.</li><li><b>Access control</b> with roles and approvals.</li><li><b>Recovery key</b> so a forgotten password never locks you out.</li><li><b>Enterprise edition</b> with multiple users is planned.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">10 · Build with Claude</div><h2>Days of planning. Drafted in minutes.</h2><p class="lead2">Describe the project in plain words. Claude drafts the full schedule and detail plan; you review it and decide.</p></div><ul class="blist"><li><b>Claude connector</b>: ask Claude in plain words, and it drafts WBS, activities, links, calendars, models, items and resources.</li><li><b>Review AI draft</b> shows everything Claude proposes. Apply or Discard; nothing changes before you Apply.</li><li><b>Undo AI change</b> takes an applied draft back out.</li><li><b>Drafts only add</b>: they never change or delete what is already in your plan.</li><li><b>You set the access</b> in Settings › Claude connector: Off, Structure only or Full. Rates and costs only with <b>Include rates and costs</b> ticked.</li><li><b>Your own Claude account</b>. Claude is a product of Anthropic; PlanExc is not affiliated with Anthropic.</li></ul></div></section><section><div class="wrap" style="text-align:center"><h2>See it on your own project.</h2><p style="color:var(--muted);margin:12px 0 26px">30-day free trial · 2 PCs · No card needed</p><a class="btn btn-primary" href="trial.html">Start free trial</a></div></section>
+<section class="fsec"><div class="wrap fgrid"><div><div class="kicker">01 · Master schedule</div><h2>Build the schedule fast.</h2><p class="lead2">A clean, high-level schedule with full CPM logic.</p></div><ul class="blist"><li><b>WBS, activities and calendars</b> with links, lags and constraints.</li><li><b>Critical path and Gantt</b>, with critical work shown clearly on the bars.</li><li><b>Baselines</b> with remaining duration and float side by side.</li><li><b>Health Check</b>: 14 DCMA checks plus 7 more, so you know the schedule is sound.</li><li><b>Primavera P6</b>: import and export, and send monthly updates as changes only.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">02 · Detail planning</div><h2>Every detail, without the clutter.</h2><p class="lead2">Keep the master schedule lean. Put the detail where it belongs.</p></div><ul class="blist"><li><b>Items and stages</b> under each activity, from reusable, versioned models.</li><li><b>Collections and phases</b>: group items, give each a phase, and the phases link into an action line. The logic builds itself.</li><li><b>Roll-up</b> from items to collections to activities, always traceable.</li><li><b>Why this date?</b> Right-click any date to see what drives it.</li><li><b>IWP and CWP work packages</b> for construction and installation teams.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">03 · Continuous monitoring</div><h2>See trouble while there is time to act.</h2><p class="lead2">Traffic lights and enablers keep the plan honest.</p></div><ul class="blist"><li><b>Traffic lights</b> on every key column: red, amber and green, with the detail one click away.</li><li><b>Detail Plan Impact</b> shows which items are pushing which activity.</li><li><b>Enabler Chain</b>: pick an activity and see every item and stage that must finish first, monitored at each update.</li><li><b>Validate</b> lists errors and warnings before they reach a report.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">04 · Site updates</div><h2>Updates from site. Control stays with you.</h2><p class="lead2">Site teams report progress. Nothing changes until you approve it.</p></div><ul class="blist"><li><b>Phone page</b> for site engineers, with QR labels to scan an item and stage.</li><li><b>Review old and new values</b> before you accept them.</li><li><b>As On date rules</b> keep every update in the right period.</li><li><b>Full history</b> of who changed what, and when.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">05 · Progress and forecast</div><h2>Plan, actual and forecast side by side.</h2><p class="lead2">Know where you are and where you will land.</p></div><ul class="blist"><li><b>Plan, actual and forecast</b> dates and quantities on one screen.</li><li><b>S-curves and progress history</b> for every level.</li><li><b>Suspend and resume</b> work, with the gap handled correctly.</li><li><b>Start Possible From / Finish Possible By</b> shows what predecessors really allow.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">06 · Space planning</div><h2>Space is a resource too.</h2><p class="lead2">Plan shops, bays, laydown areas and access routes, not just time.</p></div><ul class="blist"><li><b>Object library</b> of blocks for assemblies, equipment and areas.</li><li><b>Animate the plan</b> over time and watch work move through the space.</li><li><b>Clashes flagged</b> the moment two blocks need the same place.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">07 · Resources, cost and cash flow</div><h2>Never run short of cash.</h2><p class="lead2">Cost and money tied to the same plan as the work.</p></div><ul class="blist"><li><b>Resources and quantities</b> spread over time, by item or activity.</li><li><b>Cost, revenue and contract value</b> linked to progress.</li><li><b>Invoicing and expected payments</b> against commitments.</li><li><b>Cash flow forecast</b> that warns you before a gap opens.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">08 · Reports</div><h2>Reports that write themselves.</h2><p class="lead2">From plan to management pack without late nights.</p></div><ul class="blist"><li><b>HTML dashboard</b> that opens in any browser or SharePoint.</li><li><b>Management pack</b> and roll-up reports, ready to share.</li><li><b>Project compare</b> to see exactly what changed between two versions.</li><li><b>Excel export</b> whenever you need the raw numbers.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">09 · Control and security</div><h2>Your data, on your PC.</h2><p class="lead2">Built for planners who are responsible for the numbers.</p></div><ul class="blist"><li><b>One project file</b> (.planx) per project, stored where you choose.</li><li><b>Access control</b> with roles and approvals.</li><li><b>Recovery key</b> so a forgotten password never locks you out.</li><li><b>Enterprise edition</b> with multiple users is planned.</li></ul></div></section><section class="fsec"><div class="wrap fgrid"><div><div class="kicker">10 · Build with Claude</div><h2>Days of planning. Drafted in minutes.</h2><p class="lead2">Describe the project in plain words. Claude drafts the full schedule and detail plan; you review it and decide.</p></div><ul class="blist"><li><b>Claude connector</b>: ask Claude in plain words, and it drafts WBS, activities, links, calendars, models, items and resources.</li><li><b>Review AI draft</b> shows everything Claude proposes. Apply or Discard; nothing changes before you Apply.</li><li><b>Undo AI change</b> takes an applied draft back out.</li><li><b>Drafts only add</b>: they never change or delete what is already in your plan.</li><li><b>You set the access</b> in Settings › Claude connector: Off, Structure only or Full. Rates and costs only with <b>Include rates and costs</b> ticked.</li><li><b>Your own Claude account</b>. Claude is a product of Anthropic; PlanExc is not affiliated with Anthropic. <a href="claude.html" style="color:#178A8A;font-weight:600">Read how it works →</a></li></ul></div></section><section><div class="wrap" style="text-align:center"><h2>See it on your own project.</h2><p style="color:var(--muted);margin:12px 0 26px">30-day free trial · 2 PCs · No card needed</p><a class="btn btn-primary" href="trial.html">Start free trial</a></div></section>
 <footer>
   <div class="wrap">
     <div>
