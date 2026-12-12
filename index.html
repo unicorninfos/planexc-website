@@ -345,6 +345,70 @@ footer nav{position:static}
 .ai-gantt .ai-apply{background:#F1FAFA;border:1px solid #CDEFEF}
 .ai-readmore{display:inline-flex;margin-left:14px;color:var(--teal);font-weight:600;font-size:15px}
 .ai-readmore:hover{color:#8ff0e6}
+
+/* problem card visuals */
+.pgrid{grid-template-columns:1fr 1fr}
+.pnew{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#04101A;background:var(--teal);padding:2px 9px;border-radius:99px}
+.pc q{font-size:17px}
+.inpx{border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+.ilbl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#178A8A;margin-bottom:8px}
+.inpx p{font-size:13.5px;color:var(--text);margin-top:10px}.inpx p b{color:#178A8A}
+.mv{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:12px;height:150px;font-size:12px;color:var(--text);position:relative;overflow:hidden}
+.mv b{font-weight:700}
+.ap{animation:pxIn 6s var(--d,0s) infinite both}
+@keyframes pxIn{0%{opacity:0;transform:translateY(5px)}8%,88%{opacity:1;transform:none}100%{opacity:0}}
+.xrace>div{display:grid;grid-template-columns:70px 1fr 50px;align-items:center;gap:8px;margin:8px 0}
+.xrace s{display:block;height:8px;border-radius:99px;background:#DDE3EA;overflow:hidden}
+.xrace s i{display:block;height:100%;border-radius:99px}
+.xrace .xslow i{background:#9AA5B5;animation:fillS 6s linear infinite}
+.xrace .xfast i{background:var(--teal);animation:fillF 6s ease-out infinite}
+.xrace em{font-style:normal;color:var(--muted);text-align:right}
+@keyframes fillS{0%{width:0}100%{width:100%}}
+@keyframes fillF{0%{width:0}12%,100%{width:100%}}
+.xpop{display:inline-block;margin-top:10px;background:#E6F7F7;color:#178A8A;padding:4px 10px;border-radius:99px;animation:pop 6s infinite both}
+@keyframes pop{0%,14%{opacity:0;transform:scale(.9)}20%,100%{opacity:1;transform:none}}
+.xbub{background:#EEF8F8;border:1px solid #CDEFEF;border-radius:10px 10px 10px 3px;padding:6px 10px;display:inline-block;margin-bottom:12px}
+.xchain2{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.xchain2 em{font-style:normal;background:#fff;border:1px solid var(--line);border-left:3px solid var(--teal);padding:4px 8px;border-radius:6px}
+.xchain2 i{font-style:normal;color:#178A8A;font-weight:700}
+.xwhy>b{display:block;margin-bottom:8px}
+.xwhy div{padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:6px;margin-top:5px}
+.xwhy .xhot{color:#C0392B;border-color:#F3C4BE;background:#FFF4F2}
+.xrev>b{display:flex;justify-content:space-between;margin-bottom:6px}
+.xrev>b span{font-size:10.5px;color:#B7791F;background:#FFF6E5;padding:1px 8px;border-radius:99px}
+.xrev div{display:grid;grid-template-columns:1.6fr .8fr 1fr;padding:5px 0;border-top:1px solid var(--line)}
+.xrev s{color:#9AA5B5}.xrev em{font-style:normal;color:#178A8A;font-weight:700}
+.xrev .xacc{display:inline-block;border:0;margin-top:6px;background:var(--teal);color:#04101A;font-weight:700;padding:3px 12px;border-radius:6px}
+.xlights div{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.xlights i{width:13px;height:13px;border-radius:50%;background:#2EB67D}
+.xlights .xtoR{animation:toR 6s infinite both}.xlights .xtoA{animation:toA 6s infinite both}
+@keyframes toR{0%,20%{background:#2EB67D}35%,45%{background:#F2A93B}60%,100%{background:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.18)}}
+@keyframes toA{0%,40%{background:#2EB67D}55%,100%{background:#F2A93B}}
+.xlights small{display:block;margin-top:8px;color:#C0392B;font-weight:600}
+.xspace .xbay{position:absolute;left:50%;top:14px;transform:translateX(-50%);width:170px;height:74px;border:2px dashed #9AA5B5;border-radius:8px;display:grid;place-items:end center;padding-bottom:3px;color:var(--muted);animation:bay 6s infinite both}
+@keyframes bay{0%,40%{border-color:#9AA5B5;background:transparent}50%,100%{border-color:#E5484D;background:rgba(229,72,77,.08)}}
+.xspace .xblk{position:absolute;top:24px;width:76px;height:28px;border-radius:6px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:11px}
+.xspace .xb1{background:#6C8CFF;left:calc(50% - 80px);animation:mvL 6s infinite both}
+.xspace .xb2{background:#F2A93B;left:calc(50% - 22px);opacity:.92;animation:mvR 6s infinite both}
+@keyframes mvL{0%{transform:translateX(-120px)}35%,100%{transform:none}}
+@keyframes mvR{0%{transform:translateX(130px)}40%,100%{transform:none}}
+.xpop2{position:absolute;left:12px;right:12px;bottom:10px;text-align:center;background:#FFF4F2;color:#C0392B;border:1px solid #F3C4BE;border-radius:99px;padding:3px 0;animation:pop2 6s infinite both}
+@keyframes pop2{0%,45%{opacity:0}55%,100%{opacity:1}}
+.xcash .xcols{display:flex;align-items:flex-end;gap:8px;height:68px;padding:0 4px}
+.xcash .xcols div{flex:1;display:flex;align-items:flex-end;gap:2px;height:100%}
+.xcash .xcols i{flex:1;border-radius:2px 2px 0 0;transform-origin:bottom;animation:grow 6s var(--d) infinite both}
+.xcash .xcols i:first-child{height:var(--a);background:#2EB67D}.xcash .xcols i:last-child{height:var(--b);background:#E5484D}
+@keyframes grow{0%{transform:scaleY(0)}12%,100%{transform:none}}
+.xcash small{position:absolute;top:8px;right:10px;color:var(--muted);font-size:10.5px}
+.xcash small i{display:inline-block;width:8px;height:8px;border-radius:2px;margin:0 3px 0 6px}.xci{background:#2EB67D}.xco{background:#E5484D}
+.xcash .xpop2{bottom:8px}
+.xrep .xbtnx{display:inline-block;font-style:normal;font-weight:700;background:var(--teal);color:#04101A;padding:4px 12px;border-radius:6px;animation:press 6s infinite both}
+@keyframes press{0%,10%{transform:none}14%{transform:scale(.92)}18%,100%{transform:none}}
+.xtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.xtiles div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 6px;text-align:center;color:var(--muted);font-size:11px}
+.xtiles b{display:block;font-size:16px;color:var(--ink)}
+.xtiles svg{display:block;width:100%;height:24px}
+@media (max-width:600px){.pgrid{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 <script type="application/ld+json">
@@ -521,15 +585,17 @@ footer nav{position:static}
       <p>Tick the ones you face. Then see how PlanExc deals with each.</p>
     </div>
     <div class="pgrid">
-      <div class="pc reveal"><i class="tick"></i><q>Your schedule has thousands of activities, and you still can't say why the slab is late.</q><div class="today"><b>Usual way:</b> Add more activities and dig through links.</div><div class="how">Right-click any date and ask <b>Why this date</b>. PlanExc shows what drives it, step by step.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>Site updates come in by WhatsApp, email and phone calls.</q><div class="today"><b>Usual way:</b> Copy, paste, chase, and hope nothing is missed.</div><div class="how">Teams update from a phone or QR label. <b>You review</b> old vs new before anything counts.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>The finish date slipped, and nobody saw it coming.</q><div class="today"><b>Usual way:</b> Find out at the monthly review.</div><div class="how">Traffic lights show <b>which detail is pushing which activity</b>, while there is still time to act.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>Two crews, one area, same week.</q><div class="today"><b>Usual way:</b> Find the clash on site.</div><div class="how"><b>Space planning</b> treats the area as a resource and flags the clash in the plan.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>Progress looks fine, but cash is running short.</q><div class="today"><b>Usual way:</b> Finance and planning work from different sheets.</div><div class="how">Cost, invoicing and payments sit on <b>the same plan</b>, so the cash gap shows early.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>The client wants a clear report by tomorrow.</q><div class="today"><b>Usual way:</b> Late night with screenshots and charts.</div><div class="how">Export a ready <b>dashboard</b> straight from your plan.</div><button type="button">How PlanExc does it &rarr;</button></div>
+      <div class="pc reveal"><i class="tick"></i><span class="pnew">New with Claude</span><q>It takes days, sometimes weeks, to build the schedule.</q><div class="today"><b>Usual way:</b> Type activity by activity, link by link, before you can plan anything.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xrace"><div><span>By hand</span><s class="xslow"><i></i></s><em>days</em></div><div><span>With Claude</span><s class="xfast"><i></i></s><em>minutes</em></div><b class="xpop">Draft ready → Review → Apply</b></div><p>Describe the project to <b>Claude</b>. It drafts the WBS, activities and links in minutes, and you review before anything is applied.</p></div></div>
+      <div class="pc reveal"><i class="tick"></i><span class="pnew">New with Claude</span><q>New to planning? You don't know which activities you need or how they link.</q><div class="today"><b>Usual way:</b> Copy an old schedule and hope it fits.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xflow"><div class="xbub">"G+5 tower, 6-day week"</div><div class="xchain2"><em class="ap" style="--d:0.0s">Piling</em><i class="ap" style="--d:0.3s">→</i><em class="ap" style="--d:0.6s">Pile caps</em><i class="ap" style="--d:0.9s">→</i><em class="ap" style="--d:1.2s">Raft</em><i class="ap" style="--d:1.5s">→</i><em class="ap" style="--d:1.8s">Columns L1</em></div></div><p><b>Claude proposes</b> the activities in a sensible order and links them. You see the logic, and learn it, before you apply.</p></div></div>
+      <div class="pc reveal"><i class="tick"></i><q>Your schedule has thousands of activities, and you still can't say why the slab is late.</q><div class="today"><b>Usual way:</b> Add more activities and dig through links.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xwhy"><b>Why this date? · Slab L3 finish 12 Aug</b><div class="ap" style="--d:0.0s">← Column C-14 pour · finish 05 Aug</div><div class="ap" style="--d:0.6s">← Rebar delivery · 29 Jul</div><div class="ap xhot" style="--d:1.2s">● Delivery 6 days late</div></div><p>Right-click any date and ask <b>Why this date</b>. PlanExc shows what drives it, step by step.</p></div></div>
+      <div class="pc reveal"><i class="tick"></i><q>Site updates come in by WhatsApp, email and phone calls.</q><div class="today"><b>Usual way:</b> Copy, paste, chase, and hope nothing is missed.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xrev"><b>Review site updates <span>2 waiting</span></b><div class="ap" style="--d:0.0s"><span>C-14 · Rebar</span><s>40%</s><em>100%</em></div><div class="ap" style="--d:0.6s"><span>C-15 · Shutter</span><s>—</s><em>Started</em></div><div class="xacc ap" style="--d:1.2s">✓ Accept</div></div><p>Teams update from a phone or QR label. <b>You review</b> old vs new before anything counts.</p></div></div>
+      <div class="pc reveal"><i class="tick"></i><q>The finish date slipped, and nobody saw it coming.</q><div class="today"><b>Usual way:</b> Find out at the monthly review.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xlights"><div><span>A1040 Basement walls</span><i class="xg"></i></div><div><span>A1050 Columns L1</span><i class="xtoR"></i></div><div><span>A1060 Columns L2</span><i class="xtoA"></i></div><small class="ap" style="--d:1.8s">C-14 rebar is pushing A1050</small></div><p>Traffic lights show <b>which detail is pushing which activity</b>, while there is still time to act.</p></div></div>
+      <div class="pc reveal"><i class="tick"></i><q>Two crews, one area, same week.</q><div class="today"><b>Usual way:</b> Find the clash on site.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xspace"><div class="xbay">Bay 2</div><div class="xblk xb1">Crew A</div><div class="xblk xb2">Crew B</div><b class="xpop2">Clash · Bay 2 · Week 14</b></div><p><b>Space planning</b> treats the area as a resource and flags the clash in the plan.</p></div></div>
+      <div class="pc reveal"><i class="tick"></i><q>Progress looks fine, but cash is running short.</q><div class="today"><b>Usual way:</b> Finance and planning work from different sheets.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xcash"><div class="xcols"><div style="--a:30%;--b:25%;--d:0.0s"><i></i><i></i></div><div style="--a:45%;--b:40%;--d:0.3s"><i></i><i></i></div><div style="--a:50%;--b:55%;--d:0.6s"><i></i><i></i></div><div style="--a:35%;--b:70%;--d:0.9s"><i></i><i></i></div><div style="--a:60%;--b:50%;--d:1.2s"><i></i><i></i></div><div style="--a:70%;--b:45%;--d:1.5s"><i></i><i></i></div></div><b class="xpop2">Cash gap · Aug</b><small><i class="xci"></i>In <i class="xco"></i>Out</small></div><p>Cost, invoicing and payments sit on <b>the same plan</b>, so the cash gap shows early.</p></div></div>
+      <div class="pc reveal"><i class="tick"></i><q>The client wants a clear report by tomorrow.</q><div class="today"><b>Usual way:</b> Late night with screenshots and charts.</div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xrep"><em class="xbtnx">Export dashboard</em><div class="xtiles"><div class="ap" style="--d:0.6s"><b>42%</b>Progress</div><div class="ap" style="--d:0.9s"><b>12 d</b>Float</div><div class="ap" style="--d:1.2s"><svg viewBox="0 0 60 26"><path d="M2 24 C 18 23, 26 14, 34 9 S 50 3, 58 2" fill="none" stroke="#2EC4C4" stroke-width="2.5"/></svg>S-curve</div></div></div><p>Export a ready <b>dashboard</b> straight from your plan.</p></div></div>
     </div>
     <div class="score reveal">
-      <div><b>You face <span id="cnt">0</span> of 6.</b><p id="msg">Tick a card to count it.</p></div>
+      <div><b>You face <span id="cnt">0</span> of 8.</b><p id="msg">Tick a card to count it.</p></div>
       <a class="btn btn-primary" href="trial.html">Try it on your own project</a>
     </div>
   </div>
@@ -719,8 +785,6 @@ footer nav{position:static}
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.querySelectorAll('.pc').forEach(function(c){
-  var b=c.querySelector('button');
-  b.addEventListener('click',function(e){e.stopPropagation();c.classList.toggle('open');b.innerHTML=c.classList.contains('open')?'Hide':'How PlanExc does it &rarr;';});
   c.addEventListener('click',function(){c.classList.toggle('me');var n=document.querySelectorAll('.pc.me').length;document.getElementById('cnt').textContent=n;
     document.getElementById('msg').textContent=n==0?'Tick a card to count it.':(n<3?'PlanExc can help with each one.':'PlanExc was built for exactly this. Try it free for 30 days.');});
 });
