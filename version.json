@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5.1",
-  "build": "05D",
+  "version": "1.0.5.3",
+  "build": "05G",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05d-1.0.5.1/PlanExc_Setup_1.0.5.1.exe",
-  "sha256": "bbe7ee6c0ba336bb256908470910baed7bd37869414de1e91de55ef13d680282",
-  "notes": "What's new in 1.0.5.1\nEnhanced: offline activation is for trials only, with a clear message on the I have a key tab\nEnhanced: Help and Ask AI explain offline trials and licence keys",
-  "published": "2026-12-11"
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05g-1.0.5.3/PlanExc_Setup_1.0.5.3.exe",
+  "sha256": "5eff709e33c653bf0d5ed01a7c286508002bcab49ede38d3a6d0d390d31ae6dd",
+  "notes": "What's new in 1.0.5.3\nNew: Claude connector: Claude drafts schedules, detail plans and resources for you to review and apply\nNew: Print the detail plan under its activities\nEnhanced: Ask AI says when it can't reach the PlanExc server\nFixed: New project is available at once after activating a licence",
+  "published": "2026-12-12"
 }
