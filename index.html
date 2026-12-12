@@ -247,19 +247,13 @@ footer nav{position:static}
 .ai h2{font-size:clamp(36px,5vw,62px);line-height:1.05;color:#fff}
 .ai h2 em{font-style:normal;background:linear-gradient(90deg,var(--teal),#8ff0e6);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ai-head p{font-size:18px;color:#AFC0D4;margin-top:18px}
-.ai-demo{display:grid;grid-template-columns:.8fr 1.6fr;gap:22px;align-items:stretch;max-width:1060px;margin:0 auto}
+.ai-demo{display:grid;grid-template-columns:1fr;gap:22px;align-items:stretch;max-width:1060px;margin:0 auto}
 .ai-card{background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);border-radius:18px;padding:22px;backdrop-filter:blur(6px);box-shadow:0 30px 80px rgba(0,0,0,.35)}
 .ai-lbl{font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:#7F93AB;font-weight:700;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center}
 .ai-lbl i{font-style:normal;color:var(--teal);letter-spacing:.04em;text-transform:none;font-weight:600}
 .ai-bubble{background:rgba(46,196,196,.10);border:1px solid rgba(46,196,196,.28);border-radius:14px 14px 14px 4px;padding:14px 16px;font-size:15px;line-height:1.55;color:#EAF7F7;min-height:128px}
 .ai-bubble .cur{display:inline-block;width:2px;height:1em;background:var(--teal);vertical-align:-2px;margin-left:2px;animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.ai-demo>.ai-card:first-child{display:flex;flex-direction:column}
-.ai-dp{margin-top:auto;padding:16px;border-radius:12px;background:rgba(0,56,224,.14);border:1px solid rgba(90,140,255,.3);font-size:13px;color:#B9C8DB;line-height:1.55}
-.ai-dp b{display:block;color:#fff;font-size:14px;margin-bottom:4px}
-.ai-dp span{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:10px 0;color:#5F7896}
-.ai-dp em{font-style:normal;font-size:12px;padding:3px 9px;border-radius:99px;background:rgba(46,196,196,.14);color:#7FE3DA}
-@media (max-width:900px){.ai-dp{margin-top:18px}}
 .ai-reply{margin-top:14px;font-size:13.5px;color:#9FB2C8;opacity:0;transition:.5s}
 .ai-reply.on{opacity:1}
 .ai-reply b{color:#fff;font-weight:600}
@@ -267,19 +261,54 @@ footer nav{position:static}
 .ai-cmp div{display:grid;grid-template-columns:96px 1fr;align-items:center;gap:10px;margin-top:8px}
 .ai-cmp s{display:block;height:8px;border-radius:99px;background:#3A4A60;text-decoration:none}
 .ai-cmp .fast{width:12%;background:var(--teal);box-shadow:0 0 14px rgba(46,196,196,.6)}
-.ai-gantt .row{display:grid;grid-template-columns:230px 1fr;align-items:center;gap:12px;padding:4px 0;border-top:1px solid rgba(255,255,255,.06);font-size:12.5px;opacity:0;transform:translateX(-8px);transition:.35s}
-.ai-gantt .row.on{opacity:1;transform:none}
-.ai-gantt .row.sum{font-weight:700;color:#fff;border-top:0}
-.ai-gantt .row.det{padding-left:16px;font-size:12px}
-.ai-gantt .track{position:relative;height:12px}
-.ai-gantt .bar{position:absolute;top:0;height:12px;border-radius:4px;background:linear-gradient(90deg,#2EC4C4,#5FE0D6);width:0;transition:width .8s cubic-bezier(.2,.8,.2,1)}
-.ai-gantt .sum .bar{background:#E8EEF6;height:6px;top:3px}
-.ai-gantt .row.grp{font-weight:600;color:#DCE6F2;margin-top:4px}
-.ai-gantt .grp .bar{background:#8DA0B7;height:4px;top:4px}
-.ai-gantt .row.det{color:#7FE3DA;background:rgba(46,196,196,.06);border-radius:6px}
-.ai-gantt .seg .bar{border-radius:2px;margin-left:1px}
-.ai-gantt .det .bar{background:rgba(46,196,196,.35);border:1px dashed rgba(46,196,196,.8);height:10px;top:1px}
-.ai-gantt .crit .bar{background:linear-gradient(90deg,#FF6B6B,#FF9B7A)}
+.ai-ask{display:grid;grid-template-columns:1.3fr 1fr;gap:26px;align-items:start}
+.ai-ask .ai-bubble{min-height:0}
+.ai-ask .ai-reply{margin-top:26px}
+.ai-scroll{overflow-x:auto}
+.ai-tbl{min-width:860px}
+.ai-tbl .row{display:grid;grid-template-columns:44px 56px 1fr 40px 76px 76px 36%;align-items:center;gap:0 10px;padding:5px 8px;font-size:12.5px;color:#DCE6F2;opacity:0;transform:translateX(-8px);transition:.35s;border-left:4px solid var(--c);border-top:1px solid rgba(255,255,255,.05)}
+.ai-tbl .row.on,.ai-tbl .row.hd{opacity:1;transform:none}
+.ai-tbl .row>span:nth-child(n+4){text-align:right;font-variant-numeric:tabular-nums;color:#9FB2C8}
+.ai-tbl .row>span:nth-child(4){text-align:center}
+.ai-tbl .hd{border-left-color:transparent;color:#7F93AB;font-size:11px;text-transform:uppercase;letter-spacing:.08em;border-top:0}
+.ai-tbl .hd>span{color:#7F93AB!important}
+.ai-tbl .lv1{font-weight:800;color:#fff;background:rgba(255,255,255,.07);border-radius:6px 6px 0 0}
+.ai-tbl .lv2{font-weight:700;color:#fff;background:color-mix(in srgb,var(--c) 22%,transparent);margin-top:6px}
+.ai-tbl .lv2>span:first-child{color:var(--c)}
+.ai-tbl .act{background:color-mix(in srgb,var(--c) 6%,transparent)}
+.ai-tbl .act>span:nth-child(1){color:color-mix(in srgb,var(--c) 70%,#fff);font-size:11.5px}
+.ai-tbl .act>span:nth-child(2){color:#9FB2C8;font-size:11.5px}
+.ai-tbl .act>span:nth-child(3){padding-left:12px}
+.ai-tbl .track{position:relative;height:12px}
+.ai-tbl .scale{display:flex;justify-content:space-between;height:auto}
+.ai-tbl .scale i{font-style:normal;font-size:10.5px;letter-spacing:0;text-transform:none}
+.ai-tbl .bar{position:absolute;top:1px;height:10px;border-radius:3px;background:var(--c);width:0;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.ai-tbl .lv1 .bar,.ai-tbl .lv2 .bar{height:5px;top:4px;border-radius:1px}
+.ai-tbl .lv2 .bar:before,.ai-tbl .lv2 .bar:after{content:"";position:absolute;top:0;width:3px;height:9px;background:var(--c)}
+.ai-tbl .lv2 .bar:after{right:0}
+.dpb{display:inline-block;font-size:9.5px;font-weight:800;letter-spacing:.06em;padding:1px 5px;border-radius:4px;background:#0038E0;color:#fff;vertical-align:1px;margin-left:4px}
+.ai-chips span i{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:6px;vertical-align:0}
+.ai-more{max-width:1060px;margin:56px auto 0}
+.ai-more-h{text-align:center;margin-bottom:24px}
+.ai-more-h h3{font-size:clamp(24px,3vw,34px);color:#fff}
+.ai-more-h p{color:#9FB2C8;margin-top:8px}
+.ai-two{display:grid;grid-template-columns:1fr 1.25fr;gap:20px}
+.ai-way{border-radius:16px;padding:24px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10)}
+.ai-tag{font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal);margin-bottom:8px}
+.ai-way h4{font-size:20px;color:#fff;font-family:var(--fh);margin-bottom:12px}
+.ai-q{font-size:14px;color:#EAF7F7;background:rgba(46,196,196,.10);border:1px solid rgba(46,196,196,.28);border-radius:12px 12px 12px 4px;padding:10px 14px;margin-bottom:12px}
+.ai-way p{font-size:14px;color:#A9BACD}
+.ai-mini{margin-top:14px;font-size:13px;color:#DCE6F2;padding:10px 12px;border-radius:8px;border-left:4px solid #2EC4C4;background:rgba(46,196,196,.08)}
+.ai-mini span{color:#2EC4C4;font-weight:700;margin-right:6px}
+.ai-items{margin-top:14px;display:grid;gap:8px}
+.ai-items div{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12.5px;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,.04)}
+.ai-items b{color:#fff;font-weight:600;min-width:150px;font-size:13px}
+.ai-items span{padding:2px 9px;border-radius:99px;background:rgba(46,196,196,.14);color:#7FE3DA;position:relative}
+.ai-items span+span:before{content:"→";position:absolute;left:-11px;color:#4E627B}
+.ai-items span+span{margin-left:8px}
+@media (max-width:900px){.ai-ask,.ai-two{grid-template-columns:1fr}}
+.ai-demo>*,.ai-ask>*,.ai-two>*{min-width:0}
+@media (max-width:640px){.ai-tbl{min-width:0}.ai-tbl .row{grid-template-columns:30px 1fr 42%;font-size:11.5px;padding:5px 6px}.ai-tbl .row>span:nth-child(2),.ai-tbl .row>span:nth-child(4),.ai-tbl .row>span:nth-child(5),.ai-tbl .row>span:nth-child(6){display:none}.ai-tbl .act>span:nth-child(3){padding-left:6px}.ai-items b{min-width:0;width:100%}}
 .ai-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;opacity:0;transition:.5s}
 .ai-chips.on{opacity:1}
 .ai-chips span{font-size:12px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);color:#CFDBEA}
@@ -301,7 +330,7 @@ footer nav{position:static}
 .ai-foot{text-align:center;margin-top:40px}
 .ai-foot p{color:#8DA0B7;font-size:13.5px;max-width:700px;margin:16px auto 0}
 .ai-foot p b{color:#CFDBEA;font-weight:600}
-@media (max-width:900px){.ai-demo{grid-template-columns:1fr}.ai-vals{grid-template-columns:1fr 1fr}.ai-gantt .row{grid-template-columns:150px 1fr;font-size:11.5px}}
+@media (max-width:900px){.ai-demo{grid-template-columns:1fr}.ai-vals{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.ai-vals{grid-template-columns:1fr}.ai-arrow{display:none}.ai{padding:80px 0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
@@ -408,21 +437,45 @@ footer nav{position:static}
     </div>
 
     <div class="ai-demo reveal" id="aidemo">
-      <div class="ai-card">
-        <div class="ai-lbl">You, in Claude</div>
-        <div class="ai-bubble"><span id="aitype"></span><span class="cur"></span></div>
-        <div class="ai-reply" id="aireply"><b>Claude:</b> Draft ready in PlanExc. Please review it before you apply.</div>
+      <div class="ai-card ai-ask">
+        <div><div class="ai-lbl">You, in Claude</div>
+        <div class="ai-bubble"><span id="aitype"></span><span class="cur"></span></div></div>
+        <div><div class="ai-reply" id="aireply"><b>Claude:</b> Draft ready in PlanExc: 5 WBS groups, 15 activities, links and a 6-day calendar. Please review it before you apply.</div>
         <div class="ai-cmp">Time to a first full draft
           <div><span>By hand</span><s></s></div>
           <div><span>With Claude</span><s class="fast"></s></div>
-        </div>
-        <div class="ai-dp"><b>Need more detail?</b>Any activity opens into a detail plan:<span><em>Activity</em>→<em>Items</em>→<em>Stages</em>→<em>Resources</em></span>Progress rolls back up to the activity, so the schedule stays readable.</div>
+        </div></div>
       </div>
       <div class="ai-card ai-gantt">
         <div class="ai-lbl">PlanExc · Review AI draft <i id="aistat">Drafting…</i></div>
-        <div class="row sum"><span>Tower A · G+5</span><div class="track"><i class="bar" data-l="0" data-w="100"></i></div></div><div class="row grp"><span>Piling and substructure</span><div class="track"><i class="bar" data-l="0" data-w="34"></i></div></div><div class="row "><span>Mobilisation and site setup</span><div class="track"><i class="bar" data-l="0" data-w="5"></i></div></div><div class="row "><span>Piling · 180 piles</span><div class="track"><i class="bar" data-l="4" data-w="12"></i></div></div><div class="row "><span>Pile caps and tie beams</span><div class="track"><i class="bar" data-l="14" data-w="10"></i></div></div><div class="row "><span>Basement raft and walls</span><div class="track"><i class="bar" data-l="22" data-w="12"></i></div></div><div class="row grp"><span>RCC frame</span><div class="track"><i class="bar" data-l="32" data-w="40"></i></div></div><div class="row crit"><span>Columns and slab · L1</span><div class="track"><i class="bar" data-l="32" data-w="8"></i></div></div><div class="row det"><span>↳ Detail plan: 24 columns, 4 slab bays</span><div class="track"><i class="bar" data-l="32" data-w="8"></i></div></div><div class="row det seg"><span>↳ Stages: rebar, shutter, pour, cure</span><div class="track"><i class="bar" data-l="32" data-w="3"></i><i class="bar" data-l="35" data-w="2"></i><i class="bar" data-l="37" data-w="1.5"></i><i class="bar" data-l="38.5" data-w="1.5"></i></div></div><div class="row crit"><span>Columns and slab · L2</span><div class="track"><i class="bar" data-l="39" data-w="8"></i></div></div><div class="row crit"><span>Columns and slab · L3 to L6</span><div class="track"><i class="bar" data-l="46" data-w="26"></i></div></div><div class="row grp"><span>MEP</span><div class="track"><i class="bar" data-l="50" data-w="32"></i></div></div><div class="row "><span>Electrical first fix</span><div class="track"><i class="bar" data-l="50" data-w="22"></i></div></div><div class="row "><span>Plumbing and drainage</span><div class="track"><i class="bar" data-l="52" data-w="23"></i></div></div><div class="row "><span>HVAC ducting</span><div class="track"><i class="bar" data-l="58" data-w="24"></i></div></div><div class="row grp"><span>Finishes and handover</span><div class="track"><i class="bar" data-l="55" data-w="45"></i></div></div><div class="row "><span>Blockwork and plaster</span><div class="track"><i class="bar" data-l="55" data-w="30"></i></div></div><div class="row crit"><span>Flooring and painting</span><div class="track"><i class="bar" data-l="75" data-w="20"></i></div></div><div class="row crit"><span>Testing and handover</span><div class="track"><i class="bar" data-l="93" data-w="7"></i></div></div>
-        <div class="ai-chips" id="aichips"><span>46 activities</span><span>4 WBS levels</span><span>63 links</span><span>6-day calendar</span><span>Detail plan: 96 items · 4 stages each</span><span>Labour on stages</span></div>
-        <div class="ai-apply" id="aiapply"><div><b>Review AI draft</b><small>Part of the draft shown · nothing is in your project yet</small></div><em>Apply</em></div>
+        <div class="ai-scroll"><div class="ai-tbl"><div class="row hd"><span>WBS</span><span>ID</span><span>Activity</span><span>Dur</span><span>Start</span><span>Finish</span><div class="track scale"><i>Jan 27</i><i>Apr</i><i>Jul</i><i>Oct</i><i>Jan 28</i></div></div><div class="row lv1" style="--c:#FFFFFF"><span>1</span><span></span><span>Tower A · G+5 residential</span><span>313</span><span>04 Jan 27</span><span>04 Jan 28</span><div class="track"><i class="bar" data-l="0" data-w="100"></i></div></div><div class="row lv2" style="--c:#9FB2C8"><span>1.1</span><span></span><span>Preliminaries</span><span>18</span><span>04 Jan 27</span><span>25 Jan 27</span><div class="track"><i class="bar" data-l="0.0" data-w="5.8"></i></div></div><div class="row act" style="--c:#9FB2C8"><span>1.1</span><span>A1000</span><span>Mobilisation and site setup</span><span>18</span><span>04 Jan 27</span><span>25 Jan 27</span><div class="track"><i class="bar" data-l="0.0" data-w="5.8"></i></div></div><div class="row lv2" style="--c:#F2A93B"><span>1.2</span><span></span><span>Substructure</span><span>108</span><span>18 Jan 27</span><span>24 May 27</span><div class="track"><i class="bar" data-l="3.8" data-w="34.5"></i></div></div><div class="row act" style="--c:#F2A93B"><span>1.2</span><span>A1010</span><span>Piling · 180 piles</span><span>48</span><span>18 Jan 27</span><span>15 Mar 27</span><div class="track"><i class="bar" data-l="3.8" data-w="15.3"></i></div></div><div class="row act" style="--c:#F2A93B"><span>1.2</span><span>A1020</span><span>Pile caps and tie beams</span><span>30</span><span>01 Mar 27</span><span>05 Apr 27</span><div class="track"><i class="bar" data-l="15.3" data-w="9.6"></i></div></div><div class="row act" style="--c:#F2A93B"><span>1.2</span><span>A1030</span><span>Basement raft</span><span>24</span><span>29 Mar 27</span><span>26 Apr 27</span><div class="track"><i class="bar" data-l="23.0" data-w="7.7"></i></div></div><div class="row act" style="--c:#F2A93B"><span>1.2</span><span>A1040</span><span>Basement walls and B1 slab</span><span>30</span><span>19 Apr 27</span><span>24 May 27</span><div class="track"><i class="bar" data-l="28.8" data-w="9.6"></i></div></div><div class="row lv2" style="--c:#2EC4C4"><span>1.3</span><span></span><span>Superstructure · RCC frame</span><span>103</span><span>24 May 27</span><span>21 Sep 27</span><div class="track"><i class="bar" data-l="38.4" data-w="32.9"></i></div></div><div class="row act" style="--c:#2EC4C4"><span>1.3</span><span>A1050</span><span>Columns and slab · L1 <b class="dpb">DP</b></span><span>21</span><span>24 May 27</span><span>17 Jun 27</span><div class="track"><i class="bar" data-l="38.4" data-w="6.6"></i></div></div><div class="row act" style="--c:#2EC4C4"><span>1.3</span><span>A1060</span><span>Columns and slab · L2</span><span>18</span><span>14 Jun 27</span><span>05 Jul 27</span><div class="track"><i class="bar" data-l="44.1" data-w="5.8"></i></div></div><div class="row act" style="--c:#2EC4C4"><span>1.3</span><span>A1070</span><span>Columns and slab · L3</span><span>18</span><span>02 Jul 27</span><span>23 Jul 27</span><div class="track"><i class="bar" data-l="49.0" data-w="5.8"></i></div></div><div class="row act" style="--c:#2EC4C4"><span>1.3</span><span>A1080</span><span>Columns and slab · L4 to L6</span><span>54</span><span>20 Jul 27</span><span>21 Sep 27</span><div class="track"><i class="bar" data-l="54.0" data-w="17.3"></i></div></div><div class="row lv2" style="--c:#6C8CFF"><span>1.4</span><span></span><span>MEP services</span><span>101</span><span>13 Jul 27</span><span>08 Nov 27</span><div class="track"><i class="bar" data-l="52.1" data-w="32.3"></i></div></div><div class="row act" style="--c:#6C8CFF"><span>1.4</span><span>A1090</span><span>Electrical first fix</span><span>78</span><span>13 Jul 27</span><span>12 Oct 27</span><div class="track"><i class="bar" data-l="52.1" data-w="24.9"></i></div></div><div class="row act" style="--c:#6C8CFF"><span>1.4</span><span>A1100</span><span>Plumbing and drainage</span><span>78</span><span>23 Jul 27</span><span>22 Oct 27</span><div class="track"><i class="bar" data-l="54.8" data-w="24.9"></i></div></div><div class="row act" style="--c:#6C8CFF"><span>1.4</span><span>A1110</span><span>HVAC ducting</span><span>72</span><span>16 Aug 27</span><span>08 Nov 27</span><div class="track"><i class="bar" data-l="61.4" data-w="23.0"></i></div></div><div class="row lv2" style="--c:#C77DFF"><span>1.5</span><span></span><span>Finishes and handover</span><span>141</span><span>23 Jul 27</span><span>04 Jan 28</span><div class="track"><i class="bar" data-l="54.8" data-w="45.2"></i></div></div><div class="row act" style="--c:#C77DFF"><span>1.5</span><span>A1120</span><span>Blockwork and plaster</span><span>90</span><span>23 Jul 27</span><span>05 Nov 27</span><div class="track"><i class="bar" data-l="54.8" data-w="28.8"></i></div></div><div class="row act" style="--c:#C77DFF"><span>1.5</span><span>A1130</span><span>Flooring and painting</span><span>48</span><span>18 Oct 27</span><span>13 Dec 27</span><div class="track"><i class="bar" data-l="78.6" data-w="15.3"></i></div></div><div class="row act" style="--c:#C77DFF"><span>1.5</span><span>A1140</span><span>Testing and handover</span><span>25</span><span>06 Dec 27</span><span>04 Jan 28</span><div class="track"><i class="bar" data-l="92.1" data-w="7.9"></i></div></div></div></div>
+        <div class="ai-chips" id="aichips"><span><i style="background:#9FB2C8"></i>1.1 Preliminaries</span><span><i style="background:#F2A93B"></i>1.2 Substructure</span><span><i style="background:#2EC4C4"></i>1.3 Superstructure · RCC frame</span><span><i style="background:#6C8CFF"></i>1.4 MEP services</span><span><i style="background:#C77DFF"></i>1.5 Finishes and handover</span></div>
+        <div class="ai-apply" id="aiapply"><div><b>Review AI draft</b><small>Example draft · nothing is in your project yet</small></div><em>Apply</em></div>
+      </div>
+    </div>
+
+    <div class="ai-more">
+      <div class="ai-more-h reveal"><h3>Need more detail? Just tell Claude.</h3><p>Two ways, and you choose for each part of the project.</p></div>
+      <div class="ai-two">
+        <div class="ai-way reveal">
+          <div class="ai-tag">1 · In the schedule</div>
+          <h4>Add more activities</h4>
+          <div class="ai-q">"Split A1080 into L4, L5 and L6, each with columns, slab and curing."</div>
+          <p>Claude adds the new activities under the right WBS group, with their links, ready for you to review.</p>
+          <div class="ai-mini"><span style="--c:#2EC4C4">1.3</span> A1080 → A1081 L4 · A1082 L5 · A1083 L6</div>
+        </div>
+        <div class="ai-way reveal">
+          <div class="ai-tag">2 · In the detail plan <b class="dpb">DP</b></div>
+          <h4>Add detailed items under an activity</h4>
+          <div class="ai-q">"For A1050, add the drawings, PRs, POs and columns, each with their stages."</div>
+          <p>The schedule stays readable. The detail lives under the activity and rolls up to it.</p>
+          <div class="ai-items">
+            <div><b>Drawings</b><span>Draft</span><span>Review</span><span>Approved</span></div>
+            <div><b>Purchase requests</b><span>Raised</span><span>Approved</span></div>
+            <div><b>Purchase orders</b><span>Issued</span><span>Delivered</span></div>
+            <div><b>Columns C1 to C24</b><span>Rebar</span><span>Shutter</span><span>Pour</span><span>Cure</span></div>
+          </div>
+        </div>
       </div>
     </div>
 
@@ -774,9 +827,9 @@ document.querySelectorAll('.pc').forEach(function(c){
 <script>
 (function(){
 var demo=document.getElementById('aidemo');if(!demo)return;
-var txt="Plan a G+5 residential tower: piling, substructure, RCC frame floor by floor, MEP and finishes. 6-day week. Add a detail plan for the frame: columns and slabs, with stages.";
+var txt="Plan a G+5 residential tower starting 4 Jan 2027: preliminaries, piling and substructure, RCC frame floor by floor, MEP, finishes and handover. 6-day week. Group it by WBS and link the activities.";
 var T=document.getElementById('aitype'),R=document.getElementById('aireply'),C=document.getElementById('aichips'),A=document.getElementById('aiapply'),S=document.getElementById('aistat');
-var rows=demo.querySelectorAll('.ai-gantt .row'),timers=[],running=false;
+var rows=demo.querySelectorAll('.ai-tbl .row:not(.hd)'),timers=[],running=false;
 var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
 function at(ms,f){timers.push(setTimeout(f,ms))}
 function show(r,on){r.classList.toggle('on',on);r.querySelectorAll('.bar').forEach(function(b){b.style.left=b.dataset.l+'%';b.style.width=on?b.dataset.w+'%':'0'})}
@@ -784,7 +837,7 @@ function final(){T.textContent=txt;R.classList.add('on');rows.forEach(function(r
 function reset(){timers.forEach(clearTimeout);timers=[];T.textContent='';R.classList.remove('on');rows.forEach(function(r){show(r,false)});C.classList.remove('on');A.classList.remove('on','go');S.textContent='Waiting…'}
 function run(){reset();var t=0;for(var i=1;i<=txt.length;i++){(function(i){at(t,function(){T.textContent=txt.slice(0,i)})})(i);t+=22}
  t+=400;at(t,function(){S.textContent='Drafting…'});
- rows.forEach(function(r,i){at(t+200+i*180,function(){show(r,true)})});t+=200+rows.length*180+300;
+ rows.forEach(function(r,i){at(t+200+i*150,function(){show(r,true)})});t+=200+rows.length*150+300;
  at(t,function(){C.classList.add('on')});at(t+500,function(){A.classList.add('on');R.classList.add('on');S.textContent='Ready to review'});
  at(t+1400,function(){A.classList.add('go')});at(t+6500,run)}
 if(reduce||!('IntersectionObserver' in window)){final();return}
