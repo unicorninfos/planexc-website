@@ -91,6 +91,10 @@ h2{font-size:clamp(30px,3.6vw,42px);line-height:1.12;color:var(--ink)}
 .card p{color:var(--muted);font-size:15px}
 
 .control{background:var(--bg-2)}
+.ai-sec{background:#fff}
+.ai-note{font-size:12.5px;color:var(--muted);margin-top:18px}
+.ai-chat{background:#F3F6FA;border-radius:10px;padding:10px 12px;font-size:13.5px;margin-bottom:14px;color:#2A3547}
+.ai-chat b{display:block;font-size:11.5px;color:var(--muted);font-weight:600;margin-bottom:3px}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
 .checks{list-style:none;margin-top:26px}
 .checks li{padding:12px 0 12px 34px;position:relative;border-bottom:1px solid var(--line);font-size:16px}
@@ -284,6 +288,7 @@ footer nav{position:static}
     <div class="menu">
       <a href="#problems">Problems we solve</a>
       <a href="#standout">Why PlanExc</a>
+      <a href="#ai">Build with Claude</a>
       <a href="features.html">Features</a>
       <a href="compare.html">PlanExc or PlanXcel</a>
       <a href="pricing.html">Pricing</a>
@@ -458,6 +463,34 @@ footer nav{position:static}
       <div class="r-row"><span>Column C-15 · Shutter</span><span><s>—</s></span><b>Started 02 Dec</b></div>
       <div class="r-row"><span>Slab S-2 · Pour</span><span><s>0%</s></span><b>35%</b></div>
       <div class="r-act"><div style="background:var(--teal);color:#04101A">Accept</div><div style="border:1px solid var(--line)">Review each</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="ai-sec" id="ai">
+  <div class="wrap split">
+    <div class="reveal">
+      <div class="kicker">New in 1.0.5.3 · Build with Claude</div>
+      <h2>Describe the project. Claude drafts the plan.</h2>
+      <p style="color:var(--muted);font-size:17px;margin-top:14px">Connect PlanExc to Claude on your PC. Ask in plain words, and Claude drafts the WBS, activities, links, calendars, models, items and resources. Nothing reaches your project until you review it and click Apply.</p>
+      <ul class="checks">
+        <li>Claude writes only a draft. You check it in <b>Review AI draft</b>, then Apply or Discard</li>
+        <li><b>Undo AI change</b> takes an applied draft back out</li>
+        <li>Drafts only add. They never change or delete what is already in your plan</li>
+        <li>You choose what Claude can see in <b>Settings › Claude connector</b>: Off, Structure only or Full</li>
+        <li>Rates and costs stay hidden unless you tick <b>Include rates and costs</b></li>
+      </ul>
+      <p class="ai-note">Uses your own Claude account. Claude is a product of Anthropic; PlanExc is not affiliated with Anthropic.</p>
+    </div>
+    <div class="review reveal">
+      <div class="ai-chat"><b>You, in Claude</b>In PlanExc, add a WBS for Tower A with piling, substructure and frame, and link the activities.</div>
+      <h4>Review AI draft <span>Not applied</span></h4>
+      <div class="r-row h"><span>Part</span><span>Action</span><span>Count</span></div>
+      <div class="r-row"><span>WBS · Tower A</span><span>Add</span><b>4</b></div>
+      <div class="r-row"><span>Activities</span><span>Add</span><b>18</b></div>
+      <div class="r-row"><span>Links</span><span>Add</span><b>21</b></div>
+      <div class="r-act"><div style="background:var(--teal);color:#04101A">Apply</div><div style="border:1px solid var(--line)">Discard</div></div>
+      <p class="ai-note" style="margin-top:12px">Example only.</p>
     </div>
   </div>
 </section>
