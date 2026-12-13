@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5.3",
-  "build": "05G",
+  "version": "1.0.5.4",
+  "build": "05H",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05g-1.0.5.3/PlanExc_Setup_1.0.5.3.exe",
-  "sha256": "5eff709e33c653bf0d5ed01a7c286508002bcab49ede38d3a6d0d390d31ae6dd",
-  "notes": "What's new in 1.0.5.3\nNew: Claude connector: Claude drafts schedules, detail plans and resources for you to review and apply\nNew: Print the detail plan under its activities\nEnhanced: Ask AI says when it can't reach the PlanExc server\nFixed: New project is available at once after activating a licence",
-  "published": "2026-12-12"
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05h-1.0.5.4/PlanExc_Setup_1.0.5.4.exe",
+  "sha256": "e490e184dd29f07b5b9ddfa34ef1539196964fc3f5bd3f5511a50fad0a59b302",
+  "notes": "What's new in 1.0.5.4\nNew: Start lag is a default column in the Detail Planning items table\nEnhanced: PlanExc checks that Claude kept the PlanExc connector and offers Retry to add it again\nEnhanced: Choosing a Claude sharing level asks whether to connect to Claude now\nEnhanced: Help chat is now in the Help menu\nFixed: Activity table and Gantt now end level",
+  "published": "2026-12-13"
 }
