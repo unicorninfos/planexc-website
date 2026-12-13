@@ -345,6 +345,176 @@ footer nav{position:static}
 .ai-gantt .ai-apply{background:#F1FAFA;border:1px solid #CDEFEF}
 .ai-readmore{display:inline-flex;margin-left:14px;color:var(--teal);font-weight:600;font-size:15px}
 .ai-readmore:hover{color:#8ff0e6}
+
+/* problem card visuals */
+.xbuild{padding:10px 12px;height:196px}
+.xbub2{background:#EEF8F8;border:1px solid #CDEFEF;border-radius:10px 10px 10px 3px;padding:5px 10px;margin-bottom:8px;font-size:12px;white-space:nowrap;overflow:hidden}
+.xbub2 b{font-size:10px;color:var(--muted);font-weight:600;margin-right:6px;text-transform:uppercase;letter-spacing:.06em}
+.xtype{display:inline-block;vertical-align:bottom;overflow:hidden;white-space:nowrap;border-right:2px solid var(--teal);animation:xtype 6s steps(38) infinite both}
+@keyframes xtype{0%{max-width:0}18%,100%{max-width:260px}}
+.xg div{display:grid;grid-template-columns:86px 1fr;align-items:center;gap:8px;height:15px;font-size:11px}
+.xg div{border-left:3px solid var(--c);padding-left:6px;margin-bottom:2px}
+.xg s{position:relative;height:8px;display:block}
+.xg i{position:absolute;top:0;height:8px;border-radius:2px;background:var(--c);transform-origin:left;animation:xgrow 6s var(--d) infinite both}
+@keyframes xgrow{0%{transform:scaleX(0)}8%,100%{transform:none}}
+.xbuild .xpop{position:absolute;right:10px;bottom:8px;margin:0;font-size:11px;animation:xpop2 6s infinite both}
+@keyframes xpop2{0%,62%{opacity:0;transform:scale(.9)}70%,100%{opacity:1;transform:none}}
+
+.pgrid{grid-template-columns:1fr 1fr}
+.pnew{align-self:flex-start;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#04101A;background:var(--teal);padding:2px 9px;border-radius:99px}
+.pc q{font-size:17px}
+.inpx{border-top:1px dashed var(--line);padding-top:12px;margin-top:auto}
+.ilbl{font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#178A8A;margin-bottom:8px}
+.inpx p{font-size:13.5px;color:var(--text);margin-top:10px}.inpx p b{color:#178A8A}
+.mv{background:var(--bg-2);border:1px solid var(--line);border-radius:12px;padding:12px;height:150px;font-size:12px;color:var(--text);position:relative;overflow:hidden}
+.mv b{font-weight:700}
+.ap{animation:pxIn 6s var(--d,0s) infinite both}
+@keyframes pxIn{0%{opacity:0;transform:translateY(5px)}8%,88%{opacity:1;transform:none}100%{opacity:0}}
+.xrace>div{display:grid;grid-template-columns:70px 1fr 50px;align-items:center;gap:8px;margin:8px 0}
+.xrace s{display:block;height:8px;border-radius:99px;background:#DDE3EA;overflow:hidden}
+.xrace s i{display:block;height:100%;border-radius:99px}
+.xrace .xslow i{background:#9AA5B5;animation:fillS 6s linear infinite}
+.xrace .xfast i{background:var(--teal);animation:fillF 6s ease-out infinite}
+.xrace em{font-style:normal;color:var(--muted);text-align:right}
+@keyframes fillS{0%{width:0}100%{width:100%}}
+@keyframes fillF{0%{width:0}12%,100%{width:100%}}
+.xpop{display:inline-block;margin-top:10px;background:#E6F7F7;color:#178A8A;padding:4px 10px;border-radius:99px;animation:pop 6s infinite both}
+@keyframes pop{0%,14%{opacity:0;transform:scale(.9)}20%,100%{opacity:1;transform:none}}
+.xbub{background:#EEF8F8;border:1px solid #CDEFEF;border-radius:10px 10px 10px 3px;padding:6px 10px;display:inline-block;margin-bottom:12px}
+.xchain2{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.xchain2 em{font-style:normal;background:#fff;border:1px solid var(--line);border-left:3px solid var(--teal);padding:4px 8px;border-radius:6px}
+.xchain2 i{font-style:normal;color:#178A8A;font-weight:700}
+.xwhy>b{display:block;margin-bottom:8px}
+.xwhy div{padding:5px 8px;background:#fff;border:1px solid var(--line);border-radius:6px;margin-top:5px}
+.xwhy .xhot{color:#C0392B;border-color:#F3C4BE;background:#FFF4F2}
+.xrev>b{display:flex;justify-content:space-between;margin-bottom:6px}
+.xrev>b span{font-size:10.5px;color:#B7791F;background:#FFF6E5;padding:1px 8px;border-radius:99px}
+.xrev div{display:grid;grid-template-columns:1.6fr .8fr 1fr;padding:5px 0;border-top:1px solid var(--line)}
+.xrev s{color:#9AA5B5}.xrev em{font-style:normal;color:#178A8A;font-weight:700}
+.xrev .xacc{display:inline-block;border:0;margin-top:6px;background:var(--teal);color:#04101A;font-weight:700;padding:3px 12px;border-radius:6px}
+.xlights div{display:flex;justify-content:space-between;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.xlights i{width:13px;height:13px;border-radius:50%;background:#2EB67D}
+.xlights .xtoR{animation:toR 6s infinite both}.xlights .xtoA{animation:toA 6s infinite both}
+@keyframes toR{0%,20%{background:#2EB67D}35%,45%{background:#F2A93B}60%,100%{background:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.18)}}
+@keyframes toA{0%,40%{background:#2EB67D}55%,100%{background:#F2A93B}}
+.xlights small{display:block;margin-top:8px;color:#C0392B;font-weight:600}
+.xspace .xbay{position:absolute;left:50%;top:14px;transform:translateX(-50%);width:170px;height:74px;border:2px dashed #9AA5B5;border-radius:8px;display:grid;place-items:end center;padding-bottom:3px;color:var(--muted);animation:bay 6s infinite both}
+@keyframes bay{0%,40%{border-color:#9AA5B5;background:transparent}50%,100%{border-color:#E5484D;background:rgba(229,72,77,.08)}}
+.xspace .xblk{position:absolute;top:24px;width:76px;height:28px;border-radius:6px;display:grid;place-items:center;color:#fff;font-weight:700;font-size:11px}
+.xspace .xb1{background:#6C8CFF;left:calc(50% - 80px);animation:mvL 6s infinite both}
+.xspace .xb2{background:#F2A93B;left:calc(50% - 22px);opacity:.92;animation:mvR 6s infinite both}
+@keyframes mvL{0%{transform:translateX(-120px)}35%,100%{transform:none}}
+@keyframes mvR{0%{transform:translateX(130px)}40%,100%{transform:none}}
+.xpop2{position:absolute;left:12px;right:12px;bottom:10px;text-align:center;background:#FFF4F2;color:#C0392B;border:1px solid #F3C4BE;border-radius:99px;padding:3px 0;animation:pop2 6s infinite both}
+@keyframes pop2{0%,45%{opacity:0}55%,100%{opacity:1}}
+.xcash .xcols{display:flex;align-items:flex-end;gap:8px;height:68px;padding:0 4px}
+.xcash .xcols div{flex:1;display:flex;align-items:flex-end;gap:2px;height:100%}
+.xcash .xcols i{flex:1;border-radius:2px 2px 0 0;transform-origin:bottom;animation:grow 6s var(--d) infinite both}
+.xcash .xcols i:first-child{height:var(--a);background:#2EB67D}.xcash .xcols i:last-child{height:var(--b);background:#E5484D}
+@keyframes grow{0%{transform:scaleY(0)}12%,100%{transform:none}}
+.xcash small{position:absolute;top:8px;right:10px;color:var(--muted);font-size:10.5px}
+.xcash small i{display:inline-block;width:8px;height:8px;border-radius:2px;margin:0 3px 0 6px}.xci{background:#2EB67D}.xco{background:#E5484D}
+.xcash .xpop2{bottom:8px}
+.xrep .xbtnx{display:inline-block;font-style:normal;font-weight:700;background:var(--teal);color:#04101A;padding:4px 12px;border-radius:6px;animation:press 6s infinite both}
+@keyframes press{0%,10%{transform:none}14%{transform:scale(.92)}18%,100%{transform:none}}
+.xtiles{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:12px}
+.xtiles div{background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 6px;text-align:center;color:var(--muted);font-size:11px}
+.xtiles b{display:block;font-size:16px;color:var(--ink)}
+.xtiles svg{display:block;width:100%;height:24px}
+@media (max-width:600px){.pgrid{grid-template-columns:1fr}}
+
+/* problems v2: dark theme, expandable */
+.probs{background:radial-gradient(900px 500px at 10% 0%,rgba(0,56,224,.18),transparent 60%),radial-gradient(800px 500px at 100% 100%,rgba(46,196,196,.12),transparent 60%),var(--navy-2);color:#E8EEF6}
+.probs .kicker{color:var(--teal)}.probs .sec-head h2{color:#fff}.probs .sec-head p{color:#AFC0D4}
+.pgrid{grid-template-columns:repeat(4,1fr);grid-auto-flow:dense}
+.pc{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.10);color:#DCE6F2}
+.pc:hover{border-color:rgba(46,196,196,.6)}
+.pc q{color:#fff}
+.pc .today{color:#A9BACD}.pc .today b{color:#FF9B85}
+.pc .tick{border-color:rgba(255,255,255,.35)}
+.pc .pl{display:flex;flex-direction:column;gap:12px;height:100%}
+.pc button{all:unset;font-size:13.5px;font-weight:600;color:var(--teal);cursor:pointer;margin-top:auto}
+.pc .inpx{display:none;border:0;margin:0;padding:0}
+.pc.open{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px;align-items:start;padding:30px;background:rgba(255,255,255,.06);border-color:rgba(46,196,196,.5)}
+.pc.open .inpx{display:block}
+.pc.open q{font-size:22px}
+.inpx p{color:#DCE6F2;font-size:15px}.inpx p b{color:var(--teal)}
+.ilbl{color:var(--teal)}
+.pc.open .mv{height:auto;min-height:230px;background:#fff;border-color:#E3E8EF;font-size:13px;padding:16px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.pc.open .xbuild{height:auto;min-height:290px}
+.pc.open .xg div{height:19px;font-size:12px;grid-template-columns:34px 150px 1fr}
+.pc.open .xg div>span:first-child{color:color-mix(in srgb,var(--c) 70%,#000);font-weight:600}
+.xg div{grid-template-columns:30px 120px 1fr}
+.xexp{margin-top:14px;font-size:12.5px;color:#2A3547;background:#F3F6FA;border-radius:8px;padding:8px 10px}
+.xdp .xdph{display:flex;align-items:center;gap:10px;font-weight:700;padding-bottom:8px;border-bottom:2px solid #EEF1F5}
+.xdp .xdph em{margin-left:auto;font-style:normal;color:#C0392B;font-weight:700}
+.xdp .xdl{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:10px 0 4px}
+.xdp>div.ap{display:grid;grid-template-columns:18px 1fr auto;align-items:center;gap:8px;padding:7px 4px;border-bottom:1px solid #EEF1F5}
+.xdp>div em{font-style:normal;color:var(--muted);font-size:12px}.xdp em.lt{color:#C0392B;font-weight:700}
+.xr,.xa,.xg2{display:inline-block;width:13px;height:13px;border-radius:50%}
+.xr{background:#E5484D;box-shadow:0 0 0 4px rgba(229,72,77,.18)}.xa{background:#F2A93B}.xg2{background:#2EB67D}
+.xdp .xwhy2{display:block!important;margin-top:10px;border:0!important;background:#EEF8F8;color:#178A8A;border-radius:8px;padding:8px 10px!important;font-size:12.5px}
+.xsite{display:grid;grid-template-columns:170px 1fr;gap:16px;align-items:start}
+.xphone{border:6px solid #1B2433;border-radius:22px;padding:10px 8px;background:#fff;min-height:200px}
+.xpt{font-size:11.5px;color:var(--muted);padding-bottom:6px;border-bottom:1px solid #EEF1F5;margin-bottom:4px}.xpt b{color:var(--ink)}
+.xphone>div.ap{display:grid;grid-template-columns:14px 1fr auto;align-items:center;gap:6px;padding:6px 2px;border-bottom:1px solid #F1F4F8;font-size:12px}
+.xphone small{grid-column:2/-1;font-size:10px;color:var(--muted);margin-top:-4px}
+.xphone i{width:10px;height:10px;border-radius:50%;display:inline-block}.sg{background:#2EB67D}.sa{background:#F2A93B}.sn{border:1.5px solid #C5CED9}
+.xphone>div.xsend{display:block;white-space:nowrap;margin-top:8px;text-align:center;background:var(--teal);color:#04101A;font-weight:700;border-radius:8px;padding:5px 0;font-size:12px}
+.xsite .xrev{font-size:12px}
+.pc:not(.open) .xsite .xrev{display:none}
+.pc:not(.open) .xsite{grid-template-columns:1fr}
+.xcurve svg{width:100%;height:150px;display:block}
+.cv{stroke-dasharray:600;animation:draw 6s var(--d,0s) infinite both}
+.cv[stroke-dasharray="5 4"],.cv[stroke-dasharray="6 4"]{animation:none}
+@keyframes draw{0%{stroke-dashoffset:600}25%,100%{stroke-dashoffset:0}}
+.xleg{display:flex;flex-wrap:wrap;gap:10px;font-size:11px;color:var(--muted);margin-top:4px}
+.xleg i{display:inline-block;width:10px;height:3px;margin-right:5px;vertical-align:3px}
+.xcurve .xpop2{position:static;display:inline-block;margin-top:8px;padding:3px 12px}
+.xdash .xdh{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.xdash .xdh span{color:var(--muted);font-size:11.5px}
+.xbtn{margin-left:auto;font-style:normal;font-weight:700;background:var(--teal);color:#04101A;padding:4px 12px;border-radius:6px;font-size:12px;animation:press 6s infinite both}
+.xkpi{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}
+.xkpi div{background:#F5F8FB;border:1px solid #E3E8EF;border-radius:8px;padding:6px;font-size:10.5px;color:var(--muted);text-align:center}
+.xkpi b{display:block;font-size:16px;color:var(--ink)}.xkpi small{display:block;font-size:9.5px}
+.xdb{display:grid;grid-template-columns:1.4fr 1fr;gap:10px;align-items:center}
+.xwbs div{display:grid;grid-template-columns:78px 1fr 30px;align-items:center;gap:6px;font-size:11px;margin:4px 0}
+.xwbs s{position:relative;height:8px;background:#F1F4F8;border-radius:99px;display:block}
+.xwbs i{position:absolute;left:0;top:0;height:8px;border-radius:99px}
+.xwbs .xw{transform-origin:left;animation:xgrow 6s var(--d) infinite both}
+.xwbs em{font-style:normal;color:var(--muted);text-align:right}
+.xdb svg{width:100%;height:70px}
+.pc:not(.open) .xdb,.pc:not(.open) .xkpi div:nth-child(n+3){display:none}
+.score{background:rgba(255,255,255,.05);border:1px solid rgba(46,196,196,.35)}
+#picked{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+#picked span{font-size:12.5px;padding:3px 10px;border-radius:99px;background:rgba(46,196,196,.15);color:#7FE3DA;border:1px solid rgba(46,196,196,.35)}
+@media (max-width:1100px){.pgrid{grid-template-columns:1fr 1fr}}
+@media (max-width:760px){.pc.open{grid-template-columns:1fr;padding:22px}.xsite{grid-template-columns:1fr}}
+@media (max-width:600px){.pgrid{grid-template-columns:1fr}}
+
+/* ===== One theme: dark site, light "app windows" ===== */
+:root{--bg:#070D1A;--bg-2:#0B1528;--text:#D5DFEC;--muted:#97A8BD;--line:rgba(255,255,255,.10);--ink:#FFFFFF}
+body{background:var(--bg)}
+.kicker,.ten div:before{color:var(--teal)}
+section{border-top:1px solid rgba(255,255,255,.05)}
+.card,.pc,.blist li,.plan,.steps div,.faq details,.cl-box,.cl-step,.prod{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.10);color:var(--text)}
+.card:hover{box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.blist li{color:var(--text)}
+.prod.main,.plan.main{background:linear-gradient(#0E1A2F,#0E1A2F) padding-box,linear-gradient(135deg,var(--teal),#1a7f9c) border-box}
+.cmp thead th{background:rgba(255,255,255,.06)}
+table.cmp td,table.cmp th{border-color:var(--line)}
+table.cl-lv{background:rgba(255,255,255,.04);border-color:var(--line)}
+table.cl-lv th{background:rgba(255,255,255,.06)}
+.cl-tag{background:rgba(46,196,196,.15);color:#7FE3DA}
+.cl-q div{background:rgba(46,196,196,.10);border-color:rgba(46,196,196,.3);color:#EAF7F7}
+.band{border:1px solid rgba(46,196,196,.35)}
+.draft{background:rgba(242,169,59,.12);border-color:rgba(242,169,59,.4);color:#F6D38F}
+.ph{background:rgba(242,169,59,.15);color:#F6D38F}
+.sb-vis{background:#0E1A2F;border:1px solid rgba(255,255,255,.08)}
+.btn-dark{background:var(--teal);color:#04101A}
+/* light app windows keep light tokens */
+.review,.ai-gantt,.pc.open .mv,.xphone{--ink:#0B1220;--text:#1B2433;--muted:#5B6678;--line:#E3E8EF;--bg-2:#F5F8FB;color:var(--text)}
+.review{border-color:#E3E8EF;box-shadow:0 30px 80px rgba(0,0,0,.45)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 <script type="application/ld+json">
@@ -518,18 +688,20 @@ footer nav{position:static}
     <div class="sec-head reveal">
       <div class="kicker">Sound familiar?</div>
       <h2>Real problems planners face every week.</h2>
-      <p>Tick the ones you face. Then see how PlanExc deals with each.</p>
+      <p>Tick the ones you face, or open any card to see how PlanExc deals with it.</p>
     </div>
     <div class="pgrid">
-      <div class="pc reveal"><i class="tick"></i><q>Your schedule has thousands of activities, and you still can't say why the slab is late.</q><div class="today"><b>Usual way:</b> Add more activities and dig through links.</div><div class="how">Right-click any date and ask <b>Why this date</b>. PlanExc shows what drives it, step by step.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>Site updates come in by WhatsApp, email and phone calls.</q><div class="today"><b>Usual way:</b> Copy, paste, chase, and hope nothing is missed.</div><div class="how">Teams update from a phone or QR label. <b>You review</b> old vs new before anything counts.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>The finish date slipped, and nobody saw it coming.</q><div class="today"><b>Usual way:</b> Find out at the monthly review.</div><div class="how">Traffic lights show <b>which detail is pushing which activity</b>, while there is still time to act.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>Two crews, one area, same week.</q><div class="today"><b>Usual way:</b> Find the clash on site.</div><div class="how"><b>Space planning</b> treats the area as a resource and flags the clash in the plan.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>Progress looks fine, but cash is running short.</q><div class="today"><b>Usual way:</b> Finance and planning work from different sheets.</div><div class="how">Cost, invoicing and payments sit on <b>the same plan</b>, so the cash gap shows early.</div><button type="button">How PlanExc does it &rarr;</button></div>
-      <div class="pc reveal"><i class="tick"></i><q>The client wants a clear report by tomorrow.</q><div class="today"><b>Usual way:</b> Late night with screenshots and charts.</div><div class="how">Export a ready <b>dashboard</b> straight from your plan.</div><button type="button">How PlanExc does it &rarr;</button></div>
+      <div class="pc reveal" data-k="Claude builds the schedule"><i class="tick"></i><div class="pl"><span class="pnew">New with Claude</span><q>It takes days, sometimes weeks, to build the schedule.</q><div class="today"><b>Usual way:</b> Type activity by activity, link by link, before you can plan anything.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xbuild"><div class="xbub2"><b>You, in Claude</b><span class="xtype">Plan a G+5 tower, 6-day week, by WBS.</span></div><div class="xg"><div class="ap" style="--d:1.4s;--c:#9FB2C8"><span>1.1</span><span>Mobilisation</span><s><i style="left:0%;width:8%"></i></s></div><div class="ap" style="--d:1.8s;--c:#F2A93B"><span>1.2</span><span>Piling</span><s><i style="left:6%;width:26%"></i></s></div><div class="ap" style="--d:2.1s;--c:#F2A93B"><span>1.2</span><span>Pile caps</span><s><i style="left:26%;width:14%"></i></s></div><div class="ap" style="--d:2.4s;--c:#F2A93B"><span>1.2</span><span>Basement raft</span><s><i style="left:38%;width:12%"></i></s></div><div class="ap" style="--d:2.8s;--c:#2EC4C4"><span>1.3</span><span>Columns and slab L1</span><s><i style="left:48%;width:12%"></i></s></div><div class="ap" style="--d:3.1s;--c:#2EC4C4"><span>1.3</span><span>Columns and slab L2</span><s><i style="left:58%;width:11%"></i></s></div><div class="ap" style="--d:3.5s;--c:#6C8CFF"><span>1.4</span><span>MEP first fix</span><s><i style="left:62%;width:30%"></i></s></div><div class="ap" style="--d:3.8s;--c:#C77DFF"><span>1.5</span><span>Finishes</span><s><i style="left:70%;width:30%"></i></s></div></div><b class="xpop">Draft ready → Review → Apply</b></div><p>Make <b>Claude your assistant</b>. Connect it to PlanExc, write a short prompt, and watch the schedule being built: WBS, activities and links, ready for you to review.</p></div></div>
+      <div class="pc reveal" data-k="Claude proposes the logic"><i class="tick"></i><div class="pl"><span class="pnew">New with Claude</span><q>New to planning? You don't know which activities you need or how they link.</q><div class="today"><b>Usual way:</b> Copy an old schedule and hope it fits.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xflow"><div class="xbub">"G+5 tower, 6-day week. I'm new to planning."</div><div class="xchain2"><em class="ap" style="--d:0.0s">Piling</em><i class="ap" style="--d:0.5s">→</i><em class="ap" style="--d:1.0s">Pile caps</em><i class="ap" style="--d:1.5s">→</i><em class="ap" style="--d:2.0s">Raft</em><i class="ap" style="--d:2.5s">→</i><em class="ap" style="--d:3.0s">Columns L1</em></div><div class="xexp ap" style="--d:3.6s"><b>Claude:</b> Pile caps follow piling in each zone (finish-to-start), so I linked them that way.</div></div><p><b>Claude proposes</b> the activities in a sensible order, links them and explains why. You learn the logic before you apply it.</p></div></div>
+      <div class="pc reveal" data-k="Detail Plan Impact"><i class="tick"></i><div class="pl"><q>Your schedule has thousands of activities, and you still can't say why the slab is late.</q><div class="today"><b>Usual way:</b> Add more activities and dig through links.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xdp"><div class="xdph"><span>A1070 · Slab L3</span><i class="xr"></i><em>Finish 12 Aug</em></div><div class="xdl">Detail plan pushing it</div><div class="ap" style="--d:0.5s"><i class="xr"></i><span>Column C-14 · Rebar</span><em class="lt">6 d late</em></div><div class="ap" style="--d:1.0s"><i class="xa"></i><span>Column C-15 · Shutter</span><em>2 d at risk</em></div><div class="ap" style="--d:1.5s"><i class="xg2"></i><span>Column C-16 · Pour</span><em>On time</em></div><div class="xwhy2 ap" style="--d:2.4s">Right-click › <b>Why this date</b> · C-14 rebar drives the slab finish</div></div><p>Keep the schedule lean. <b>Traffic lights</b> on the detail plan show exactly which items are pushing the date, and <b>Why this date</b> traces it step by step.</p></div></div>
+      <div class="pc reveal" data-k="Phone updates with review"><i class="tick"></i><div class="pl"><q>Site updates come in by WhatsApp, email and phone calls.</q><div class="today"><b>Usual way:</b> Copy, paste, chase, and hope nothing is missed.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xsite"><div class="xphone"><div class="xpt">Scan › <b>Column C-14</b></div><div class="ap" style="--d:0.4s"><i class="sg"></i><span>Rebar</span><b>100%</b><small>Synced</small></div><div class="ap" style="--d:0.8s"><i class="sa"></i><span>Shutter</span><b>60%</b><small>Pending</small></div><div class="ap" style="--d:1.2s"><i class="sn"></i><span>Pour</span><b>—</b><small></small></div><div class="ap" style="--d:1.6s"><i class="sn"></i><span>Cure</span><b>—</b><small></small></div><div class="xsend ap" style="--d:2.2s">Send update</div></div><div class="xrev"><b>Review site updates <span>2 waiting</span></b><div class="ap" style="--d:2.8s"><span>C-14 · Rebar</span><s>40%</s><em>100%</em></div><div class="ap" style="--d:3.2s"><span>C-14 · Shutter</span><s>0%</s><em>60%</em></div><div class="xacc ap" style="--d:3.8s">✓ Accept</div></div></div><p>Site teams scan a QR label and update <b>each stage</b> on the phone page. <b>You review</b> old vs new before anything counts.</p></div></div>
+      <div class="pc reveal" data-k="Traffic lights"><i class="tick"></i><div class="pl"><q>The finish date slipped, and nobody saw it coming.</q><div class="today"><b>Usual way:</b> Find out at the monthly review.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xlights"><div><span>A1040 Basement walls</span><i class="xg"></i></div><div><span>A1050 Columns L1</span><i class="xtoR"></i></div><div><span>A1060 Columns L2</span><i class="xtoA"></i></div><div><span>A1140 Handover</span><i class="xtoA"></i></div><small class="ap" style="--d:3.0s">Amber at the first sign; red before the finish moves</small></div><p>Traffic lights change <b>as soon as</b> a detail item slips, while there is still time to act.</p></div></div>
+      <div class="pc reveal" data-k="Space planning"><i class="tick"></i><div class="pl"><q>Two crews, one area, same week.</q><div class="today"><b>Usual way:</b> Find the clash on site.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xspace"><div class="xbay">Bay 2</div><div class="xblk xb1">Crew A</div><div class="xblk xb2">Crew B</div><b class="xpop2">Clash · Bay 2 · Week 14</b></div><p><b>Space planning</b> treats the area as a resource and flags the clash in the plan.</p></div></div>
+      <div class="pc reveal" data-k="Cost and cash S-curves"><i class="tick"></i><div class="pl"><q>Progress looks fine, but cash is running short.</q><div class="today"><b>Usual way:</b> Finance and planning work from different sheets.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xcurve"><svg viewBox="0 0 320 140" preserveAspectRatio="none"><g stroke="#E3E8EF"><line x1="20" x2="315" y1="20" y2="20"/><line x1="20" x2="315" y1="50" y2="50"/><line x1="20" x2="315" y1="80" y2="80"/><line x1="20" x2="315" y1="110" y2="110"/></g><path class="gap" d="M150 92 C 175 80, 200 66, 225 56 L 225 76 C 200 86, 175 98, 150 104 Z" fill="rgba(229,72,77,.15)"/><path class="cv" style="--d:0s" d="M20 128 C 80 126, 120 100, 170 72 S 260 22, 315 16" stroke="#9AA5B5" stroke-width="2" fill="none" stroke-dasharray="5 4"/><path class="cv" style="--d:.4s" d="M20 128 C 70 127, 110 110, 150 92 S 200 66, 225 56" stroke="#2EC4C4" stroke-width="3" fill="none"/><path class="cv" style="--d:.8s" d="M225 56 C 250 46, 280 32, 315 26" stroke="#2EC4C4" stroke-width="2.5" fill="none" stroke-dasharray="6 4"/><path class="cv" style="--d:1.2s" d="M20 130 C 70 130, 110 118, 150 104 S 200 86, 225 76 S 290 50, 315 40" stroke="#2EB67D" stroke-width="2.5" fill="none"/><line x1="225" x2="225" y1="10" y2="132" stroke="#178A8A" stroke-dasharray="2 3"/><text x="228" y="12" font-size="9" fill="#178A8A">As On</text></svg><div class="xleg"><span><i style="background:#9AA5B5"></i>Planned</span><span><i style="background:#2EC4C4"></i>Actual cost</span><span><i style="background:#2EC4C4;opacity:.5"></i>Forecast</span><span><i style="background:#2EB67D"></i>Cash in</span></div><b class="xpop2">Cash gap · Aug</b></div><p>Planned, actual and forecast <b>S-curves</b> sit next to cash in, on the same plan, so the cash gap shows early.</p></div></div>
+      <div class="pc reveal" data-k="One-click dashboard"><i class="tick"></i><div class="pl"><q>The client wants a clear report by tomorrow.</q><div class="today"><b>Usual way:</b> Late night with screenshots and charts.</div><button type="button">See it in PlanExc &rarr;</button></div><div class="inpx"><div class="ilbl">In PlanExc</div><div class="mv xdash"><div class="xdh"><b>Tower A · Dashboard</b><span>As On 12 Dec 2027</span><em class="xbtn">Export dashboard</em></div><div class="xkpi"><div class="ap" style="--d:0.6s"><b>42%</b>Actual<small>Plan 47%</small></div><div class="ap" style="--d:0.9s"><b>0.89</b>SPI</div><div class="ap" style="--d:1.2s"><b>6</b>Critical</div><div class="ap" style="--d:1.5s"><b>21 Sep</b>Next milestone</div></div><div class="xdb"><div class="xwbs"><div><span>Substructure</span><s><i style="width:100%;background:#F2A93B;opacity:.35"></i><i class="xw" style="width:100%;background:#F2A93B;--d:1.0s"></i></s><em>100%</em></div><div><span>RCC frame</span><s><i style="width:68%;background:#2EC4C4;opacity:.35"></i><i class="xw" style="width:55%;background:#2EC4C4;--d:1.3s"></i></s><em>55%</em></div><div><span>MEP</span><s><i style="width:35%;background:#6C8CFF;opacity:.35"></i><i class="xw" style="width:22%;background:#6C8CFF;--d:1.6s"></i></s><em>22%</em></div><div><span>Finishes</span><s><i style="width:10%;background:#C77DFF;opacity:.35"></i><i class="xw" style="width:4%;background:#C77DFF;--d:1.9s"></i></s><em>4%</em></div></div><svg viewBox="0 0 120 60"><path d="M4 56 C 30 54, 50 34, 70 22 S 100 6, 116 4" stroke="#9AA5B5" stroke-dasharray="4 3" fill="none" stroke-width="1.6"/><path class="cv" style="--d:1.2s" d="M4 57 C 30 56, 50 40, 70 30" stroke="#2EC4C4" fill="none" stroke-width="2.4"/></svg></div></div><p>Generate a <b>dashboard at any time</b>, with one click, from the latest data. It opens in any browser or SharePoint.</p></div></div>
     </div>
     <div class="score reveal">
-      <div><b>You face <span id="cnt">0</span> of 6.</b><p id="msg">Tick a card to count it.</p></div>
+      <div><b>You face <span id="cnt">0</span> of 8.</b><p id="msg">Tick the problems you face to build your list.</p><div id="picked"></div></div>
       <a class="btn btn-primary" href="trial.html">Try it on your own project</a>
     </div>
   </div>
@@ -720,9 +892,12 @@ const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
 document.querySelectorAll('.pc').forEach(function(c){
   var b=c.querySelector('button');
-  b.addEventListener('click',function(e){e.stopPropagation();c.classList.toggle('open');b.innerHTML=c.classList.contains('open')?'Hide':'How PlanExc does it &rarr;';});
-  c.addEventListener('click',function(){c.classList.toggle('me');var n=document.querySelectorAll('.pc.me').length;document.getElementById('cnt').textContent=n;
-    document.getElementById('msg').textContent=n==0?'Tick a card to count it.':(n<3?'PlanExc can help with each one.':'PlanExc was built for exactly this. Try it free for 30 days.');});
+  function setOpen(o){c.classList.toggle('open',o);b.innerHTML=o?'Hide &uarr;':'See it in PlanExc &rarr;';}
+  b.addEventListener('click',function(e){e.stopPropagation();setOpen(!c.classList.contains('open'));});
+  c.addEventListener('click',function(e){if(e.target.closest('.inpx'))return;c.classList.toggle('me');if(c.classList.contains('me'))setOpen(true);
+    var sel=[].slice.call(document.querySelectorAll('.pc.me')),n=sel.length;document.getElementById('cnt').textContent=n;
+    document.getElementById('msg').textContent=n==0?'Tick the problems you face to build your list.':'What PlanExc gives you:';
+    document.getElementById('picked').innerHTML=sel.map(function(x){return '<span>'+x.dataset.k+'</span>'}).join('');});
 });
 
 (function(){
