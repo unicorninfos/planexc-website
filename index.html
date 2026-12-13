@@ -491,6 +491,30 @@ footer nav{position:static}
 @media (max-width:1100px){.pgrid{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){.pc.open{grid-template-columns:1fr;padding:22px}.xsite{grid-template-columns:1fr}}
 @media (max-width:600px){.pgrid{grid-template-columns:1fr}}
+
+/* ===== One theme: dark site, light "app windows" ===== */
+:root{--bg:#070D1A;--bg-2:#0B1528;--text:#D5DFEC;--muted:#97A8BD;--line:rgba(255,255,255,.10);--ink:#FFFFFF}
+body{background:var(--bg)}
+.kicker,.ten div:before{color:var(--teal)}
+section{border-top:1px solid rgba(255,255,255,.05)}
+.card,.pc,.blist li,.plan,.steps div,.faq details,.cl-box,.cl-step,.prod{background:rgba(255,255,255,.04);border-color:rgba(255,255,255,.10);color:var(--text)}
+.card:hover{box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.blist li{color:var(--text)}
+.prod.main,.plan.main{background:linear-gradient(#0E1A2F,#0E1A2F) padding-box,linear-gradient(135deg,var(--teal),#1a7f9c) border-box}
+.cmp thead th{background:rgba(255,255,255,.06)}
+table.cmp td,table.cmp th{border-color:var(--line)}
+table.cl-lv{background:rgba(255,255,255,.04);border-color:var(--line)}
+table.cl-lv th{background:rgba(255,255,255,.06)}
+.cl-tag{background:rgba(46,196,196,.15);color:#7FE3DA}
+.cl-q div{background:rgba(46,196,196,.10);border-color:rgba(46,196,196,.3);color:#EAF7F7}
+.band{border:1px solid rgba(46,196,196,.35)}
+.draft{background:rgba(242,169,59,.12);border-color:rgba(242,169,59,.4);color:#F6D38F}
+.ph{background:rgba(242,169,59,.15);color:#F6D38F}
+.sb-vis{background:#0E1A2F;border:1px solid rgba(255,255,255,.08)}
+.btn-dark{background:var(--teal);color:#04101A}
+/* light app windows keep light tokens */
+.review,.ai-gantt,.pc.open .mv,.xphone{--ink:#0B1220;--text:#1B2433;--muted:#5B6678;--line:#E3E8EF;--bg-2:#F5F8FB;color:var(--text)}
+.review{border-color:#E3E8EF;box-shadow:0 30px 80px rgba(0,0,0,.45)}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 <script type="application/ld+json">
