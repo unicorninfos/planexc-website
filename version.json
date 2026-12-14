@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5.4",
-  "build": "05H",
+  "version": "1.0.5.7",
+  "build": "05K",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05h-1.0.5.4/PlanExc_Setup_1.0.5.4.exe",
-  "sha256": "e490e184dd29f07b5b9ddfa34ef1539196964fc3f5bd3f5511a50fad0a59b302",
-  "notes": "What's new in 1.0.5.4\nNew: Start lag is a default column in the Detail Planning items table\nEnhanced: PlanExc checks that Claude kept the PlanExc connector and offers Retry to add it again\nEnhanced: Choosing a Claude sharing level asks whether to connect to Claude now\nEnhanced: Help chat is now in the Help menu\nFixed: Activity table and Gantt now end level",
-  "published": "2026-12-13"
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05k-1.0.5.7/PlanExc_Setup_1.0.5.7.exe",
+  "sha256": "120ca9760d6a7f95fa10eed14d66d521266b9ad806f2bb1d86d7f6365f61f757",
+  "notes": "What's new in 1.0.5.7\nNew: Automatic project snapshots\nEnhanced: Setup installs while Claude is running\nEnhanced: Activity table fills to the Gantt split at start-up and when a project opens\nFixed: Date drop-down box\nFixed: About shows the correct build",
+  "published": "2026-12-14"
 }
