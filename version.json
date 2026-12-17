@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5.7",
-  "build": "05K",
+  "version": "1.0.5.8",
+  "build": "05M",
   "channel": "Trial (Beta)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05k-1.0.5.7/PlanExc_Setup_1.0.5.7.exe",
-  "sha256": "120ca9760d6a7f95fa10eed14d66d521266b9ad806f2bb1d86d7f6365f61f757",
-  "notes": "What's new in 1.0.5.7\nNew: Automatic project snapshots\nEnhanced: Setup installs while Claude is running\nEnhanced: Activity table fills to the Gantt split at start-up and when a project opens\nFixed: Date drop-down box\nFixed: About shows the correct build",
-  "published": "2026-12-14"
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05m-1.0.5.8/PlanExc_Setup_1.0.5.8.exe",
+  "sha256": "42043a1c70757e5c59eddba0117cd2cd75f4167be581d3231fb8ecb5483dccac",
+  "notes": "What's new in 1.0.5.8\nNew: P6 XER import and AI connector with exchange folder\nEnhanced: Detail Plan column order and resources pane resize\nEnhanced: Collection phase titles and Add Collection layout\nFixed: Bulk delete, milestone table, blurred scroll\nEnhanced: Grey active tab and mobile setup text\nEnhanced: Trial keys work on any number of PCs",
+  "published": "2026-12-17"
 }
