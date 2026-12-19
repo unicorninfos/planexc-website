@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5.10",
-  "build": "05O",
+  "version": "1.0.5.8",
+  "build": "05M",
   "channel": "Test (pre-release)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05o-1.0.5.10/PlanExc_Setup_1.0.5.10.exe",
-  "sha256": "2d4a745f967df43357125cd70cdbdb20fc88f4503ada537c8ef5d054dbd96090",
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05m-1.0.5.8/PlanExc_Setup_1.0.5.8.exe",
+  "sha256": "42043a1c70757e5c59eddba0117cd2cd75f4167be581d3231fb8ecb5483dccac",
   "notes": "",
-  "published": "2026-12-18"
+  "published": "2026-12-17"
 }
