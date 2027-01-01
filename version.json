@@ -1,9 +1,9 @@
 {
-  "version": "1.0.5.8",
-  "build": "05M",
-  "channel": "Test (pre-release)",
-  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build05m-1.0.5.8/PlanExc_Setup_1.0.5.8.exe",
-  "sha256": "42043a1c70757e5c59eddba0117cd2cd75f4167be581d3231fb8ecb5483dccac",
-  "notes": "",
-  "published": "2026-12-17"
+  "version": "1.0.5.20",
+  "build": "1.0.5.20",
+  "channel": "Trial (Beta)",
+  "download_url": "https://github.com/unicorninfos/planexc-releases/releases/download/build-1.0.5.20/PlanExc_Setup_1.0.5.20.exe",
+  "sha256": "c1822da342ccb6967c0a0ad2988950dd1fb11455d996dac846858615b38ffac5",
+  "notes": "What's new in 1.0.5.20\nNew: Extend my trial once, in its last 7 days or after it ends\nNew: Periodic earned progress payments with an automatic final cutoff\nEnhanced: Cash flow forecasts every resource's remaining cost and warns of double counts\nEnhanced: Dates, float and critical path stay after reopening until the next F9\nEnhanced: Find and replace, saved filters and column search in Detail Planning\nEnhanced: Aggregate makes one snapshot per cutoff with a review tree\nFixed: Zero-day stage dates, smoother scrolling and sharper Gantt headings",
+  "published": "2027-01-01"
 }
